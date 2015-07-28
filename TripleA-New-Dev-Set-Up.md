@@ -22,3 +22,4 @@ Workspace one folder above where you cloned triplea
 - new project "triplea"
 - fix build folders, src has an "excluded" in it:
 -- build path should just be 'src' and 'test', and everything in them with no exclusion
+- all jars in lib folder should be on classpath, likely picked up automatically
