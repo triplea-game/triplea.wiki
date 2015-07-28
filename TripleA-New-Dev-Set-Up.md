@@ -15,7 +15,7 @@ The following command should work
 ## Set up your IDE
 
 ### IntelliJ
-<placeholder, please fill me in>
+`<placeholder, please fill me in>`
 
 ### Eclipse
 Workspace one folder above where you cloned triplea
