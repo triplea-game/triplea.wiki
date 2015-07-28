@@ -16,6 +16,7 @@ The following command should work
 
 ### IntelliJ
 `<placeholder, please fill me in>`
+`<placeholder for setting the code style formatter>`
 
 ### Eclipse
 Workspace one folder above where you cloned triplea
@@ -23,6 +24,8 @@ Workspace one folder above where you cloned triplea
 - fix build folders, src has an "excluded" in it:
 -- build path should just be 'src' and 'test', and everything in them with no exclusion
 - all jars in lib folder should be on classpath, likely picked up automatically
+`<placeholder for setting the code style formatter>`
+
 
 ## Running tripleA and tests
 
