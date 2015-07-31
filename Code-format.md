@@ -1,7 +1,6 @@
 Java Code format is a slightly modified version of google code style:  http://google.github.io/styleguide/javaguide.html
 
-Code formatter (can be imported into eclipse and intelliJ) is checked in:
-- TODO: give location of the file
+Code formatter (can be imported into eclipse and intelliJ) is checked in: https://github.com/triplea-game/triplea/blob/master/triplea_java_eclipse_format_style.xml
 
 ### Format Discussions
 - https://github.com/triplea-game/triplea/issues/18
