@@ -6,8 +6,11 @@ Also you'll need a mergetool. Opendiff is a nice one for mac, meld is working we
 
 `$ git mergetool <file_in_conflict>`
  Now use the merge tool to resolve the conflict. You should have a LHS, RHS, and a third view that shows what the output file will look like. Once done, save, and quite
+
 `$ git add <file_in_conflict>`
-`$ git commit   # note, it is important to not have an argument to this commit, you're telling git that you've done all merge resolutions`
+
+`$ git commit`
+   Note, it is important to not have an argument to this commit, you're telling git that you've done all merge resolutions`
 
 
 ## Create github.com account on github
@@ -17,6 +20,7 @@ pick a username, real name setting in there should be set to "Jane Doe" along wi
 
 ## Set author and email:
 `$ git config --global user.name "Jane Doe"`
+
 `$ git config --global user.email "janeDoe@email.com"`
 
 ## Create SSH key and upload it to github
@@ -32,7 +36,9 @@ git clone git@github.com:JaneDoe/triplea.git
 After doing this check the git remote repositories, it should look like this:
 
 `$ git remote -v`
+
 `origin	git@github.com:JaneDoe/triplea.git (fetch)`
+
 `origin	git@github.com:JaneDoe/triplea.git (push)`
 
 
@@ -44,9 +50,13 @@ After doing this check the git remote repositories, it should look like this:
 Now check your remote listing, should look like this:
 
 `$ git remote -v`
+
 `origin	git@github.com:JaneDoe/triplea.git (fetch)`
+
 `origin	git@github.com:JaneDoe/triplea.git (push)`
+
 `upstream	https://github.com/triplea-game/triplea.git (fetch)`
+
 `upstream	https://github.com/triplea-game/triplea.git (push)`
 
 ## Branching and pushing to origin (the repository fork)
@@ -67,28 +77,41 @@ The strategy is to pretty much sync your repository, then push that to the remot
 
 Using this listing:
 `$ git remote -v`
+
 `origin	git@github.com:JaneDoe/triplea.git (fetch)`
+
 `origin	git@github.com:JaneDoe/triplea.git (push)`
+
 `upstream	https://github.com/triplea-game/triplea.git (fetch)`
+
 `upstream	https://github.com/triplea-game/triplea.git (push)`
 
 
 First you need to deal with any current work. To do this first do:
 `$ git stash  (see merging local branches if you want to avoid stash, stash creates an anonymous branch, puts it on a stack, then hides the work from you. You can get the work by via "stash pop")
+
 `$ git checkout master  # switch to your master branch`
+
 `$ git fetch origin  # update origin local contents`
+
 `$ git merge origin/master  # this will sync your current local branch with your origin/master branch`
+
 `$ git fetch upstream  # fetches tripleA repo contents `
+
 `$ git merge upstream/master  # merges  tripleA repo to your current branch`
+
 `$ git push origin master  # pushes the sync'ed changes up to your fork`
+
 `$ git stash pop   # if you have any conflicting work stashed, you'll now have to merge work)`
 
 ## Merging between local branches
 
 `$ git checkout -b myTemporaryBranch  # create a new branch`
+
 `$ git commit -m "commit of stuff before merge" # for example, we're committing stuff we already have`
 
-  ## now let's say time has passed, or  for whatever reason your local 'master' branch has been updated.
+  Now let's say time has passed, or  for whatever reason your local 'master' branch has been updated.
+
 `$ git merge master  # merge your local "master" branch into your current branch`
 
 
