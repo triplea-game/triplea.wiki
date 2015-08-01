@@ -1,5 +1,3 @@
-## Git Workflows
-
 ### Create github.com account on github
 pick a username, real name setting in there should be set to "Jane Doe" along with email to "janeDoe@email.com"
 
