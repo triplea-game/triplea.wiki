@@ -1,16 +1,6 @@
 You'll need to take steps on github, and on your local machine. Assume local machine unless otherwise mentioned. Also, to make the example easier, let's use as example values a person with real name "`Jane Doe`" with email "`janeDoe@email.com`"
 
 
-## how to resolve merge conflicts
-Also you'll need a mergetool. Opendiff is a nice one for mac, meld is working well for me on linux. You use the mergetool via:
-
-`$ git mergetool <file_in_conflict>`
- Now use the merge tool to resolve the conflict. You should have a LHS, RHS, and a third view that shows what the output file will look like. Once done, save, and quite
-
-`$ git add <file_in_conflict>`
-
-`$ git commit`
-   Note, it is important to not have an argument to this commit, you're telling git that you've done all merge resolutions`
 
 
 ## Create github.com account on github
@@ -119,3 +109,14 @@ First you need to deal with any current work. To do this first do:
 `git pull --rebase`
 
 This is the preferred way to update a local branch when it has been updated remotely. If there are merge conflicts, the pull rebase will fail, and git status will list "both modified" for each in merge conflict. 
+
+## how to resolve merge conflicts
+Also you'll need a mergetool. Opendiff is a nice one for mac, meld is working well for me on linux. You use the mergetool via:
+
+`$ git mergetool <file_in_conflict>`
+ Now use the merge tool to resolve the conflict. You should have a LHS, RHS, and a third view that shows what the output file will look like. Once done, save, and quite
+
+`$ git add <file_in_conflict>`
+
+`$ git commit`
+   Note, it is important to not have an argument to this commit, you're telling git that you've done all merge resolutions`
