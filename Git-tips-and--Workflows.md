@@ -28,6 +28,7 @@ Done via github.com, click the "fork" button on the tripleA repo screen: https:/
 `git clone git@github.com:JaneDoe/triplea.git`
 
 or, to clone into a specific folder:
+
 `git clone git@github.com:JaneDoe/triplea.git folderName`
 
 After doing this check the git remote repositories, it should look like this:
