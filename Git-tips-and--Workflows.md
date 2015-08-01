@@ -1,25 +1,30 @@
-You'll need to take steps on github, and on your local machine. Assume local machine unless otherwise mentioned. Also, to make the example easier, let's use as example values a person with real name "`Jane Doe`" with email "`janeDoe@email.com`"
+## Tips
+* Git is different from other repositories in that is distributed.
+** all branches are first class citizens
+** entire git repo is downloaded locally
+* Commits are identified by a SHA1 checksum, git commits are referred to as a "SHA" in some context
 
+## Workflows (getting set up with)
 
-## Create github.com account on github
+### Create github.com account on github
 pick a username, real name setting in there should be set to "Jane Doe" along with email to "janeDoe@email.com"
 
-## Locally install git http://git-scm.com/downloads
+### Locally install git http://git-scm.com/downloads
 
-## Locally set author and email:
+### Locally set author and email:
 `$ git config --global user.name "Jane Doe"`
 
 `$ git config --global user.email "janeDoe@email.com"`
 
-## Create local SSH key and upload it to github
+### Create local SSH key and upload it to github
 Note, you'll create a private and public key in this step. Make sure to identify which is never share the private key, only ever share the public one.
 - Generate key: https://help.github.com/articles/generating-ssh-keys/
 - On github.com, in your personal settings section, look for SSH keys, it has an upload section.
 
-## Create fork of tripleA repo on github
+### Create fork of tripleA repo on github
 Done via github.com, click the "fork" button on the tripleA repo screen: https://github.com/triplea-game/triplea
 
-## Clone your new fork locally
+### Clone your new fork locally
 `git clone git@github.com:JaneDoe/triplea.git`
 
 After doing this check the git remote repositories, it should look like this:
@@ -31,7 +36,7 @@ After doing this check the git remote repositories, it should look like this:
 `origin	git@github.com:JaneDoe/triplea.git (push)`
 
 
-## Branching and pushing to origin (the repository fork)
+### Branching and pushing to origin (the repository fork)
 
 | Git Command |What it does|
 |---|---|
@@ -44,7 +49,7 @@ After doing this check the git remote repositories, it should look like this:
 | $ git branch -D renamed_branch  | deletes branch, local only, -D forces deletion if there are commits on the branch not yet merged |
 |---|---|
 
-## Add tripleA repository as an upstream repository
+### Add tripleA repository as an upstream repository
 (TODO: there might be a git@github URL for this, but maybe only for those with merge privileges)
 `$ git add remote upstream https://github.com/triplea-game/triplea.git`
 
@@ -61,7 +66,7 @@ Now check your remote listing, should look like this:
 `upstream	https://github.com/triplea-game/triplea.git (push)`
 
 
-## syncing your fork to the tripleA repository
+### syncing your fork to the tripleA repository
 The strategy is to pretty much sync your repository, then push that to the remote.
 
 Using this listing:
@@ -93,7 +98,7 @@ First you need to deal with any current work. To do this first do:
 
 `$ git stash pop   # if you have any conflicting work stashed, you'll now have to merge work)`
 
-## Merging between local branches
+### Merging between local branches
 
 `$ git checkout -b myTemporaryBranch  # create a new branch`
 
@@ -104,12 +109,12 @@ First you need to deal with any current work. To do this first do:
 `$ git merge master  # merge your local "master" branch into your current branch`
 
 
-## Non-merge Update of your current branch (from origin)
+### Non-merge Update of your current branch (from origin)
 `git pull --rebase`
 
 This is the preferred way to update a local branch when it has been updated remotely. If there are merge conflicts, the pull rebase will fail, and git status will list "both modified" for each in merge conflict. 
 
-## how to resolve merge conflicts
+### how to resolve merge conflicts
 Also you'll need a mergetool. Opendiff is a nice one for mac, meld is working well for me on linux. You use the mergetool via:
 
 `$ git mergetool <file_in_conflict>`
@@ -119,3 +124,8 @@ Also you'll need a mergetool. Opendiff is a nice one for mac, meld is working we
 
 `$ git commit`
    Note, it is important to not have an argument to this commit, you're telling git that you've done all merge resolutions`
+
+### cherry pick commits between branches
+`$ git cherry-pick *commit sha*`
+
+git finds the commit identified by the SHA passed in, and applies that commit to the local branch. 
