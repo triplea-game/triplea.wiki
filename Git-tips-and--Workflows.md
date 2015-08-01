@@ -1,7 +1,7 @@
 ## Tips
 * Git is different from other repositories in that is distributed.
 ** all branches are first class citizens
-** entire git repo is downloaded locally
+** entire git repo is downloaded locally, from there your local repo is a first class citizen. Allows you to branch and commit and do everything locally. You can then push those changes to any other repository (a remote). To push to repositories you do not own, do so via a pull request (for this, find the branch you wish to have merged/pushed in the github ui, then follow the pull request prompts)
 * Commits are identified by a SHA1 checksum, git commits are referred to as a "SHA" in some context
 
 ## Workflows (getting set up with)
