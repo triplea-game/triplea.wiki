@@ -127,4 +127,4 @@ Also you'll need a mergetool. Opendiff is a nice one for mac, meld is working we
 ### cherry pick commits between branches
 `$ git cherry-pick *commit sha*`
 
-git finds the commit identified by the SHA passed in, and applies that commit to the local branch. 
+git finds the commit identified by the SHA passed in, which can be on any branch, and applies that commit to the local branch. 
