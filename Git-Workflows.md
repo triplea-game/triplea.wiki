@@ -128,3 +128,9 @@ Also you'll need a mergetool. Opendiff is a nice one for mac, meld is working we
 `$ git cherry-pick *commit sha*`
 
 git finds the commit identified by the SHA passed in, which can be on any branch, and applies that commit to the local branch. 
+
+
+### revert files
+`$ git checkout $file`
+
+Works on folders too. More formally speaking it sets the file or folder (and all children, ie: recursive) back to the current branch (removing modifications, but does not untracked delete files)
