@@ -17,11 +17,11 @@ Note, you'll create a private and public key in this step. Make sure to identify
 Done via github.com, click the "fork" button on the tripleA repo screen: https://github.com/triplea-game/triplea
 
 ### Clone your new fork locally
-`git clone git@github.com:JaneDoe/triplea.git`
+`$ git clone git@github.com:JaneDoe/triplea.git`
 
 or, to clone into a specific folder:
 
-`git clone git@github.com:JaneDoe/triplea.git folderName`
+`$ git clone git@github.com:JaneDoe/triplea.git folderName`
 
 After doing this check the git remote repositories, it should look like this:
 
@@ -47,6 +47,7 @@ After doing this check the git remote repositories, it should look like this:
 
 ### Add tripleA repository as an upstream repository
 (TODO: there might be a git@github URL for this, but maybe only for those with merge privileges)
+
 `$ git add remote upstream https://github.com/triplea-game/triplea.git`
 
 Now check your remote listing, should look like this:
@@ -78,7 +79,9 @@ Using this listing:
 
 
 First you need to deal with any current work. To do this first do:
-`$ git stash  (see merging local branches if you want to avoid stash, stash creates an anonymous branch, puts it on a stack, then hides the work from you. You can get the work by via "stash pop")
+`$ git stash`
+
+(see merging local branches if you want to avoid stash, stash creates an anonymous branch, puts it on a stack, then hides the work from you. You can get the work by via "stash pop")
 
 `$ git checkout master  # switch to your master branch`
 
