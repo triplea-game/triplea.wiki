@@ -1,27 +1,26 @@
 You'll need to take steps on github, and on your local machine. Assume local machine unless otherwise mentioned. Also, to make the example easier, let's use as example values a person with real name "`Jane Doe`" with email "`janeDoe@email.com`"
 
 
-
-
 ## Create github.com account on github
 pick a username, real name setting in there should be set to "Jane Doe" along with email to "janeDoe@email.com"
 
-## Install git http://git-scm.com/downloads
+## Locally install git http://git-scm.com/downloads
 
-## Set author and email:
+## Locally set author and email:
 `$ git config --global user.name "Jane Doe"`
 
 `$ git config --global user.email "janeDoe@email.com"`
 
-## Create SSH key and upload it to github
+## Create local SSH key and upload it to github
+Note, you'll create a private and public key in this step. Make sure to identify which is never share the private key, only ever share the public one.
 - Generate key: https://help.github.com/articles/generating-ssh-keys/
 - On github.com, in your personal settings section, look for SSH keys, it has an upload section.
 
-## Create tripleA fork
-In github, click the "fork" button from the tripleA repo: https://github.com/triplea-game/triplea
+## Create fork of tripleA repo on github
+Done via github.com, click the "fork" button on the tripleA repo screen: https://github.com/triplea-game/triplea
 
-## Now clone your fork
-git clone git@github.com:JaneDoe/triplea.git
+## Clone your new fork locally
+`git clone git@github.com:JaneDoe/triplea.git`
 
 After doing this check the git remote repositories, it should look like this:
 
