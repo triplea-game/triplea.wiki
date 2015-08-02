@@ -1,4 +1,5 @@
 ## Get a linux style shell
+(edit: chris: this is not necessary, you can use git for windows, or tortoiseGit)
 Either:
 - use linux
 - find the Mac OS terminal
