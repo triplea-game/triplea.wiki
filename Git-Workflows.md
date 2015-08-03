@@ -87,11 +87,11 @@ First you need to deal with any current work. To do this first do:
 
 `$ git fetch origin  # update origin local contents`
 
-`$ git merge origin/master  # this will sync your current local branch with your origin/master branch`
+`$ git pull --rebase`   # this will sync your current local branch with your origin/master branch`
 
 `$ git fetch upstream  # fetches tripleA repo contents `
 
-`$ git merge upstream/master  # merges  tripleA repo to your current branch`
+`$ git pull --rebase upstream master`  # pulls changes from the upstream repository
 
 `$ git push origin master  # pushes the sync'ed changes up to your fork`
 
