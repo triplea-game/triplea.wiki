@@ -28,8 +28,11 @@ origin	git@github.com:JaneDoe/triplea.git (push)
 upstream	https://github.com/triplea-game/triplea.git (fetch)
 upstream	https://github.com/triplea-game/triplea.git (push)
 ```
+### updating locally from your fork
+`$ git pull --rebase`
 
-### syncing your fork to the upstream tripleA repository
+
+### syncing upstream tripleA repository into your fork
 ```
 $ git checkout master
 
