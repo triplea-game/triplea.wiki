@@ -20,72 +20,28 @@ $ git clone git@github.com:JaneDoe/triplea.git folderToCloneIntoName
 ```
 
 ### Add tripleA repository as an upstream repository
-(TODO: there might be a git@github URL for this, but maybe only for those with merge privileges)
+```
+$ git add remote upstream https://github.com/triplea-game/triplea.git
+$ git remote -v
+origin	git@github.com:JaneDoe/triplea.git (fetch)
+origin	git@github.com:JaneDoe/triplea.git (push)
+upstream	https://github.com/triplea-game/triplea.git (fetch)
+upstream	https://github.com/triplea-game/triplea.git (push)
+```
 
-`$ git add remote upstream https://github.com/triplea-game/triplea.git`
+### syncing your fork to the upstream tripleA repository
+```
+$ git checkout master
 
-Now check your remote listing, should look like this:
+$ git fetch upstream
+$ git pull --rebase upstream master
 
-`$ git remote -v`
+$ git fetch origin
+$ git pull --rebase
 
-`origin	git@github.com:JaneDoe/triplea.git (fetch)`
+$ git push origin master
+```
 
-`origin	git@github.com:JaneDoe/triplea.git (push)`
-
-`upstream	https://github.com/triplea-game/triplea.git (fetch)`
-
-`upstream	https://github.com/triplea-game/triplea.git (push)`
-
-
-### syncing your fork to the tripleA repository
-The strategy is to pretty much sync your repository, then push that to the remote.
-
-Using this listing:
-`$ git remote -v`
-
-`origin	git@github.com:JaneDoe/triplea.git (fetch)`
-
-`origin	git@github.com:JaneDoe/triplea.git (push)`
-
-`upstream	https://github.com/triplea-game/triplea.git (fetch)`
-
-`upstream	https://github.com/triplea-game/triplea.git (push)`
-
-
-First you need to deal with any current work. To do this first do:
-`$ git stash`
-
-(see merging local branches if you want to avoid stash, stash creates an anonymous branch, puts it on a stack, then hides the work from you. You can get the work by via "stash pop")
-
-`$ git checkout master  # switch to your master branch`
-
-`$ git fetch origin  # update origin local contents`
-
-`$ git pull --rebase`   # this will sync your current local branch with your origin/master branch`
-
-`$ git fetch upstream  # fetches tripleA repo contents `
-
-`$ git pull --rebase upstream master`  # pulls changes from the upstream repository
-
-`$ git push origin master  # pushes the sync'ed changes up to your fork`
-
-`$ git stash pop   # if you have any conflicting work stashed, you'll now have to merge work)`
-
-### Merging between local branches
-
-`$ git checkout -b myTemporaryBranch  # create a new branch`
-
-`$ git commit -m "commit of stuff before merge" # for example, we're committing stuff we already have`
-
-  Now let's say time has passed, or  for whatever reason your local 'master' branch has been updated.
-
-`$ git merge master  # merge your local "master" branch into your current branch`
-
-
-### Non-merge Update of your current branch (from origin)
-`git pull --rebase`
-
-This is the preferred way to update a local branch when it has been updated remotely. If there are merge conflicts, the pull rebase will fail, and git status will list "both modified" for each in merge conflict. 
 
 ### how to resolve merge conflicts
 Also you'll need a mergetool. Opendiff is a nice one for mac, meld is working well for me on linux. You use the mergetool via:
@@ -93,9 +49,10 @@ Also you'll need a mergetool. Opendiff is a nice one for mac, meld is working we
 `$ git mergetool <file_in_conflict>`
  Now use the merge tool to resolve the conflict. You should have a LHS, RHS, and a third view that shows what the output file will look like. Once done, save, and quite
 
-`$ git add <file_in_conflict>`
-
-`$ git commit`
+```
+$ git add <file_in_conflict>
+$ git commit
+```
    Note, it is important to not have an argument to this commit, you're telling git that you've done all merge resolutions`
 
 ### cherry pick commits between branches
@@ -122,5 +79,4 @@ Works on folders too. More formally speaking it sets the file or folder (and all
 | $ git branch -d renamed_branch  | deletes branch, local only |
 | $ git branch -D renamed_branch  | deletes branch, local only, -D forces deletion if there are commits on the branch not yet merged |
 |---|---|
-
 
