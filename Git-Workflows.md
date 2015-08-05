@@ -1,49 +1,23 @@
-### Create github.com account on github
-pick a username, real name setting in there should be set to "Jane Doe" along with email to "janeDoe@email.com"
-
-### Locally install git http://git-scm.com/downloads
-
-### Locally set author and email:
-`$ git config --global user.name "Jane Doe"`
-
-`$ git config --global user.email "janeDoe@email.com"`
-
-### Create local SSH key and upload it to github
-Note, you'll create a private and public key in this step. Make sure to identify which is never share the private key, only ever share the public one.
-- Generate key: https://help.github.com/articles/generating-ssh-keys/
-- On github.com, in your personal settings section, look for SSH keys, it has an upload section.
+### Getting Started
+* Create github.com account on github
+* Create local SSH key and upload it to github
+** Generate key: https://help.github.com/articles/generating-ssh-keys/
+** On github.com, in your personal settings section, look for SSH keys, it has an upload section.
+* Locally install git http://git-scm.com/downloads
+* Locally set author and email:
+```
+$ git config --global user.name "Jane Doe"
+$ git config --global user.email "janeDoe@email.com"
+```
 
 ### Create fork of tripleA repo on github
-Done via github.com, click the "fork" button on the tripleA repo screen: https://github.com/triplea-game/triplea
+Done via github.com, click the "fork" button: https://github.com/triplea-game/triplea
 
-### Clone your new fork locally
-`$ git clone git@github.com:JaneDoe/triplea.git`
-
-or, to clone into a specific folder:
-
-`$ git clone git@github.com:JaneDoe/triplea.git folderName`
-
-After doing this check the git remote repositories, it should look like this:
-
-`$ git remote -v`
-
-`origin	git@github.com:JaneDoe/triplea.git (fetch)`
-
-`origin	git@github.com:JaneDoe/triplea.git (push)`
-
-
-### Branching and pushing to origin (the repository fork)
-
-| Git Command |What it does|
-|---|---|
-| $ git branch | shows current branch |
-| $ git checkout -b *myNewBranchName*  | creates a new branch |
-| $ git checkout -m *renamed_branch* | renames current branch |
-| $ git push origin renamed_branch  | pushes branch to origin (your fork on github) |
-| $ git push origin :renamed_branch  | deletes branch on origin (does not impact local, remote only) |
-| $ git branch -d renamed_branch  | deletes branch, local only |
-| $ git branch -D renamed_branch  | deletes branch, local only, -D forces deletion if there are commits on the branch not yet merged |
-|---|---|
+### Create a clone of your Fork
+```
+$ git clone git@github.com:JaneDoe/triplea.git
+$ git clone git@github.com:JaneDoe/triplea.git folderToCloneIntoName
+```
 
 ### Add tripleA repository as an upstream repository
 (TODO: there might be a git@github URL for this, but maybe only for those with merge privileges)
@@ -134,3 +108,5 @@ git finds the commit identified by the SHA passed in, which can be on any branch
 `$ git checkout $file`
 
 Works on folders too. More formally speaking it sets the file or folder (and all children, ie: recursive) back to the current branch (removing modifications, but does not untracked delete files)
+
+
