@@ -32,7 +32,7 @@ upstream	https://github.com/triplea-game/triplea.git (push)
 `$ git pull --rebase`
 
 
-### syncing upstream tripleA repository into your fork
+### syncing your fork with the upstream tripleA repository
 ```
 $ git checkout master
 
