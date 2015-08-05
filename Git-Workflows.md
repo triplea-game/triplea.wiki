@@ -110,3 +110,17 @@ git finds the commit identified by the SHA passed in, which can be on any branch
 Works on folders too. More formally speaking it sets the file or folder (and all children, ie: recursive) back to the current branch (removing modifications, but does not untracked delete files)
 
 
+### Branching and pushing to origin (the repository fork)
+
+| Git Command |What it does|
+|---|---|
+| $ git branch | shows current branch |
+| $ git checkout -b *myNewBranchName*  | creates a new branch |
+| $ git checkout -m *renamed_branch* | renames current branch |
+| $ git push origin renamed_branch  | pushes branch to origin (your fork on github) |
+| $ git push origin :renamed_branch  | deletes branch on origin (does not impact local, remote only) |
+| $ git branch -d renamed_branch  | deletes branch, local only |
+| $ git branch -D renamed_branch  | deletes branch, local only, -D forces deletion if there are commits on the branch not yet merged |
+|---|---|
+
+
