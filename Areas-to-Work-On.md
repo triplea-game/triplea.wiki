@@ -22,17 +22,21 @@
   - typing a number after moving a unit repeats the move "n" times where n == the number typed
   - faster scrolling using arrow keys
 - game experience and controls
+  - map download indicator
+  - uninstalled maps give prompt to download instead of the game closing
   - better sounds
   - better map gfx
   - better UI control layouts (for example, the welcome screen menu could be improved)
   - better selection of transports, easier timer moving units around
   - grouping and organizing settings together, adding a description to each setting
 - lobby improvements
+  - game staging screens show when you do not have a map
   - friends
   - save game automatically capture players, players from save games are highlighted in the lobby
 - game statistics
   - Java version of lobby users (will allow devs to jump to more modern java)
   - Map play counts, which maps are really popular and should get focus?
+  - show pings
 - game internationalization
   - Strings grouped and framework added to show translated versions as an option
 - AI work
