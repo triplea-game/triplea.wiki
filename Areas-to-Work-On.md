@@ -18,7 +18,6 @@
   - units are highlighed on hover, can be selected with space and then released with another space bar click
   - typing a number after moving a unit repeats the move "n" times where n == the number typed
   - faster scrolling using arrow keys
-  - 
 - game experience and controls
   - better sounds
   - better map gfx
