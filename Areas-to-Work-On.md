@@ -1,3 +1,6 @@
+- source forge deprecation
+  - website
+  - installation links of where to get the install file
 - installation / user upgrades
   - old map saves can be loaded in new engines (lots of code benefits of doing this too)
   - faster upgrade / installation
