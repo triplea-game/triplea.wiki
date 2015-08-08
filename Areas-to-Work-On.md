@@ -21,8 +21,9 @@
 - game experience and controls
   - better sounds
   - better map gfx
-  - better UI control layouts
+  - better UI control layouts (for example, the welcome screen menu could be improved)
   - better selection of transports, easier timer moving units around
+  - grouping and organizing settings together, adding a description to each setting
 - lobby improvements
   - friends
   - save game automatically capture players, players from save games are highlighted in the lobby
