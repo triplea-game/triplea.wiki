@@ -1,0 +1,34 @@
+- installation / user upgrades
+  - old map saves can be loaded in new engines (lots of code benefits of doing this too)
+  - faster upgrade / installation
+- improving code base
+  - modernizing development pipeline
+  - bug fixes
+  - removing unused or incomplete features
+  - removing unnecessary complexity, simplify the necessary complexity
+  - general cleanup (remove commented out code)
+  - add more unit tests
+  - add automated integration and or functional tests (large scope, higher level tests)
+ - gameplay efficiency improvements:
+  - pre-planning of purchases, purchases "templates"
+  - maybe pre-planning of combat moves
+  - lower latency network play (client game moves can take a long time to execute)
+  - faster battle calcing
+- game usability improvement on laptop (playing without a mouse or when right click is difficult is not so fun)
+  - units are highlighed on hover, can be selected with space and then released with another space bar click
+  - typing a number after moving a unit repeats the move "n" times where n == the number typed
+  - faster scrolling using arrow keys
+  - 
+- game experience and controls
+  - better sounds
+  - better map gfx
+  - better UI control layouts
+  - better selection of transports, easier timer moving units around
+- lobby improvements
+  - friends
+  - save game automatically capture players, players from save games are highlighted in the lobby
+- game statistics
+  - Java version of lobby users (will allow devs to jump to more modern java)
+  - Map play counts, which maps are really popular and should get focus?
+- game internationalization
+  - Strings grouped and framework added to show translated versions as an option
