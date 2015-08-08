@@ -35,3 +35,7 @@
   - Map play counts, which maps are really popular and should get focus?
 - game internationalization
   - Strings grouped and framework added to show translated versions as an option
+- AI work
+  - AI code design updates, clean up / organize the code
+  - fixes to gameplay logic
+  - performance updates
