@@ -7,10 +7,11 @@ Code formatter (can be imported into eclipse and intelliJ) is checked in: https:
 - https://github.com/triplea-game/triplea/issues/19
 
 ### Current Deviations from google formatter
-- setting id="org.eclipse.jdt.core.formatter.comment.line_length" value="140"
+- setting id="org.eclipse.jdt.core.formatter.comment.line_length" value="120"
 - setting id="org.eclipse.jdt.core.formatter.join_lines_in_comments" value="false"
 - setting id="org.eclipse.jdt.core.formatter.join_wrapped_lines" value="false"
-- setting id="org.eclipse.jdt.core.formatter.lineSplit" value="140"
+- setting id="org.eclipse.jdt.core.formatter.lineSplit" value="120"
+- setting id="org.eclipse.jdt.core.formatter.put_empty_statement_on_new_line" value="true"
 
 
 ### Installing the formatter in IntelliJ
