@@ -80,32 +80,32 @@ Before you begin building the releases, open up a copy of TripleA (any recent ve
 *	World War II Global-battlemap_skin  
   
 Now to build:  
-1.	If you are Windows:
-  1.	`ant release`
-    1.	This generates:
-      1.	zip for all platforms
-      2.	zip for bots
-      3.	zip for lobby server (we do not distribute this)
-      4.	zip with source files
-      5.	windows installer exe
-      6.	windows installer exe with bundled java
-    2.	Copy these files out of the ‘release’ directory and into some temporary directory
-  2.	Copy the above listed maps (and only those) into the ‘maps’ directory.  You want to copy BOTH the .zip and the .properties files for each of those listed maps.
-  3.	`ant release`
-    1.	Again, copy these larger files out of the release directory into a new different temp directory.  You can also delete the server-zip, since we don’t need both.
-2.	If you are Mac OS:
-  1.	`ant macRelease` and `ant zip` and `ant zipServer` and `ant zipSource` and `ant zipBots`
-    1.	This generates: 
-      1.	zip for all platforms
-      2.	zip for bots
-      3.	zip for lobby server (we do not distribute this)
-      4.	zip with source files
-      5.	Mac os dmg app
-  2.	Copy the above listed maps (and only those) into the ‘maps’ directory.  You want to copy BOTH the .zip and the .properties files for each of those listed maps.
-  3.	`ant macRelease` and `ant zip` and `ant zipServer` and `ant zipSource` and `ant zipBots`
-    1.	Again, copy these larger files out of the release directory into a new different temp directory.  You can also delete the server-zip, since we don’t need both.
-3.	Using SFTP, upload these to our sourceforge site: https://sourceforge.net/projects/triplea/files/
-  1.	Assuming your version number is 1.8.0.7, you will create a “1_8_0_7” and “1_8_0_7_extra_maps” directories, under the root “triplea” directory for a stable release, and under “TripleA_Unstable” for beta releases.  
+If you are Windows:  
+1.	`ant release`
+  1.	This generates:
+    1.	zip for all platforms
+    2.	zip for bots
+    3.	zip for lobby server (we do not distribute this)
+    4.	zip with source files
+    5.	windows installer exe
+    6.	windows installer exe with bundled java
+  2.	Copy these files out of the ‘release’ directory and into some temporary directory
+2.	Copy the above listed maps (and only those) into the ‘maps’ directory.  You want to copy BOTH the .zip and the .properties files for each of those listed maps.
+3.	`ant release`
+  1.	Again, copy these larger files out of the release directory into a new different temp directory.  You can also delete the server-zip, since we don’t need both.  
+If you are Mac OS:  
+1.	`ant macRelease` and `ant zip` and `ant zipServer` and `ant zipSource` and `ant zipBots`
+  1.	This generates: 
+    1.	zip for all platforms
+    2.	zip for bots
+    3.	zip for lobby server (we do not distribute this)
+    4.	zip with source files
+    5.	Mac os dmg app
+2.	Copy the above listed maps (and only those) into the ‘maps’ directory.  You want to copy BOTH the .zip and the .properties files for each of those listed maps.
+3.	`ant macRelease` and `ant zip` and `ant zipServer` and `ant zipSource` and `ant zipBots`
+  1.	Again, copy these larger files out of the release directory into a new different temp directory.  You can also delete the server-zip, since we don’t need both.  
+Using SFTP, upload these to our sourceforge site: https://sourceforge.net/projects/triplea/files/  
+Assuming your version number is 1.8.0.7, you will create a “1_8_0_7” and “1_8_0_7_extra_maps” directories, under the root “triplea” directory for a stable release, and under “TripleA_Unstable” for beta releases.  
   
 Unless you are rich and have both a Mac and Windows computers to release on, we will now need to find someone to release the version you were unable to.  
 It seriously pisses off our users when we release a new version but have the Mac version missing for a week, so please:  
