@@ -64,7 +64,7 @@ That branch is then available for testing and having bug fixes merged into it. T
 ## Build all the versions we will need:
 You will need both a Windows and a Mac computer.  We will assume you are lacking one of them.
 We are going to create 2 versions of each release: a ‘basic’ version, and a version that contains extra maps.  (Optional in the future: switch to just using the extra map version, which users prefer because everyone comes for the WWIIvX games.)  
-You can see the latest copy of all maps using SVN: https://sourceforge.net/p/tripleamaps/code
+You can see the latest copy of all maps using SVN: https://sourceforge.net/p/tripleamaps/code  
 Before you begin building the releases, open up a copy of TripleA (any recent version) and download the following maps (or redownload them to make sure they are fresh, if you already have them):
 *	270BC
 *	270BC-old_skin
@@ -93,6 +93,7 @@ If you are Windows:
 2.	Copy the above listed maps (and only those) into the ‘maps’ directory.  You want to copy BOTH the .zip and the .properties files for each of those listed maps.
 3.	`ant release`
   1.	Again, copy these larger files out of the release directory into a new different temp directory.  You can also delete the server-zip, since we don’t need both.  
+
 If you are Mac OS:  
 1.	`ant macRelease` and `ant zip` and `ant zipServer` and `ant zipSource` and `ant zipBots`
   1.	This generates: 
@@ -104,6 +105,7 @@ If you are Mac OS:
 2.	Copy the above listed maps (and only those) into the ‘maps’ directory.  You want to copy BOTH the .zip and the .properties files for each of those listed maps.
 3.	`ant macRelease` and `ant zip` and `ant zipServer` and `ant zipSource` and `ant zipBots`
   1.	Again, copy these larger files out of the release directory into a new different temp directory.  You can also delete the server-zip, since we don’t need both.  
+
 Using SFTP, upload these to our sourceforge site: https://sourceforge.net/projects/triplea/files/  
 Assuming your version number is 1.8.0.7, you will create a “1_8_0_7” and “1_8_0_7_extra_maps” directories, under the root “triplea” directory for a stable release, and under “TripleA_Unstable” for beta releases.  
   
