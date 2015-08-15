@@ -53,7 +53,7 @@ The version number actually exists in 3 places, and must be changed in all 3 to 
 Change in all three, then assuming all previous steps have been good, Tag the release:
 ```
 git checkout -b release_1_8_0_7
-git tag -a v1.8.0.7 -m 'release_1_8_0_7'
+git tag -a 1.8.0.7 -m 'release_1_8_0_7'
 git push origin release_1_8_0_7
 git push origin --tags
 git tag -l
@@ -79,7 +79,7 @@ Before you begin building the releases, open up a copy of TripleA (any recent ve
 *	World War II Global
 *	World War II Global-battlemap_skin  
   
-Now to build:
+Now to build:  
 1.	If you are Windows:
   1.	`ant release`
     1.	This generates:
