@@ -20,7 +20,8 @@
   - lower latency network play (client game moves can take a long time to execute)
   - faster battle calcing
 
-## game usability improvement on laptop (playing without a mouse or when right click is difficult is not so fun)
+## game usability improvement on laptop
+(playing without a mouse or when right click is difficult is not so fun)
   - units are highlighed on hover, can be selected with space and then released with another space bar click
   - typing a number after moving a unit repeats the move "n" times where n == the number typed
   - faster scrolling using arrow keys
