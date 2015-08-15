@@ -1,10 +1,9 @@
 # How to release TripleA
-
 ## Steps to take before tagging a release:
-1.	Ensure you have the latest version (git pull)
-2.	Ensure Java 6 compatibility:
-2.a.	Download Oracle JDK6 and an old copy of Eclipse that works with java 6.  Install both on a VM, and make sure there no other Java versions installed so that Eclipse does not get mixed up.
-2.b.	Download the source onto vm somehow and set up the eclipse project.
+1	Ensure you have the latest version (git pull)
+2	Ensure Java 6 compatibility:
+2a	Download Oracle JDK6 and an old copy of Eclipse that works with java 6.  Install both on a VM, and make sure there no other Java versions installed so that Eclipse does not get mixed up.
+2.1.	Download the source onto vm somehow and set up the eclipse project.
 	c.	Make sure there are no “problems” or Red X’s anywhere in the project.
 	d.	Ensure it compiles and can run a few games.
 	e.	If there	are any problems or red bits, then change the code to be java 6 compatible and commit to the repo.
