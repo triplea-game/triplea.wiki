@@ -1,19 +1,33 @@
-## Get a linux style shell
-(edit: chris: this is not necessary, you can use git for windows, or tortoiseGit)
-Either:
-- use linux
-- find the Mac OS terminal
-- use cygwin
+At the end of this document you will be able to:
+- simulate a Travis build (local gradle build)
+- run an ant build (current build process but soon to be deprecated with gradle)
+- get set up in eclipse or intelliJ - import project, compile, run tests and run game
 
-## Get git
-The following command should work 
-`% which git`
+## Things you'll need
 
-## Fork the main repo in github to your account
-## Do the git clone
-`git clone <repo-url-you-just-forked>`
+- eclipse or intelliJ
+- github account
+- A shell with: git, ant
 
-## Set up your IDE
+Cygwin is a decent shell emulator for windows.
+
+
+## Cloning
+- First fork the main repo
+- `git clone <repo-url-you-just-forked>`  (TODO: this can be better captured with hub commands)
+
+## Building
+
+Simply matter of running ant (compiles, tests, builds jar), or ./gradlew check (compiles and tests). Travis runs the gradle command and will be expanded to also build artifacts.
+
+```
+$ cd triplea-game
+$ ant
+$ ./gradlew check
+<placeholder, add commands to build gradle artifacts>
+```
+
+## IDE Setup
 
 ### IntelliJ
 `<placeholder, please fill me in>`
@@ -28,7 +42,7 @@ Workspace one folder above where you cloned triplea
 `<placeholder for setting the code style formatter>`
 
 
-## Running tripleA and tests
+## IDE: Running tripleA and tests
 
 Main game launcher is "GameRunner.java". When running, you need the following folders on the classpath:
 - maps
