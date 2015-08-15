@@ -41,7 +41,7 @@
   - show pings
   - save game manager, includes meta data when saving/load game, so you can browse your save games similar to how the download games are browsed.
 
-## game statistics
+## game/lobby usage statistics
   - Java version of lobby users (will allow devs to jump to more modern java)
   - Map play counts, which maps are really popular and should get focus?
 
