@@ -1,16 +1,22 @@
 # How to release TripleA  
 ## Steps to take before tagging a release:
 1.	Ensure you have the latest version (git pull)
-2.	Ensure Java 6 compatibility:
+2.	Decide if we need to upgrade any of the libraries and packages we use
+  1.	We have two locations for these:
+    1.	`lib/` directory contains the java libraries we use.  Some are used only for the server, some only for testing.
+    2.	`installer/` directory contains the embedded JRE used for the Windows release that comes bundled with Java.
+      1.	To create the embedded JRE, install the latest Java JRE on a windows computer, then zip up the installed directory, and copy it into the installer dir.  Do not forget to change the ant build script to point to the new version.
+  2.	These should be updated on a regular basis to the latest versions that meet our compatibility requirements (all libraries should work with java 6 still), but should NEVER be updated on a stable release.  Libraries and the JRE should only be updated on an unstable release, that way users can test them before we go to stable.
+3.	Ensure Java 6 compatibility:
   1.	Download Oracle JDK6 and an old copy of Eclipse that works with java 6.  Install both on a VM, and make sure there no other Java versions installed so that Eclipse does not get mixed up.
   2.	Download the source onto vm somehow and set up the eclipse project.
   3.	Make sure there are no “problems” or Red X’s anywhere in the project.
   4.	Ensure it compiles and can run a few games.
   5.	If there	are any problems or red bits, then change the code to be java 6 compatible and commit to the repo.
-3.	Ensure all tests are passing:
+4.	Ensure all tests are passing:
   1.	Using ant and/or eclipse, run all unit tests (`ant test`).  
   2.	Ensure that all are passing.  Fix any bugs and commit.  It might be worth running the tests under multiple versions of the JDK.
-4.	Ensure build scripts still work, and the game can run and play:
+5.	Ensure build scripts still work, and the game can run and play:
   1.	Run `ant zip`
   2.	Unpack the zip file generated.  Run triplea from this directory.
   3.	Test the following situations at a bare minimum (our unit tests cover virtually nothing):
@@ -23,8 +29,8 @@
     5.	Play by Email, and Play by Forum
       1.	You can test both at once by setting up a game against yourself that has both settings enabled.  You will probably need to add two email addresses for this to work.  I also recommend testing the play by forum against both AxisAndAllies.org and TripleAWarClub.org, and also testing the play by email against both a gmail and a hotmail email account.
   4.	Assuming this is all good, go ahead and delete this copy.	
-5.	Make sure the changelog is filled with just about all significant changes and bug fixes.
-6.	Make sure a ‘beta’ copy has been out in the wild for at least 1-2 weeks, with no bugs reported against it and no changes to it since it was out.
+6.	Make sure the changelog is filled with just about all significant changes and bug fixes.
+7.	Make sure a ‘beta’ copy has been out in the wild for at least 1-2 weeks, with no bugs reported against it and no changes to it since it was out.
   1.	This is especially true about “stable” releases.  When you think you are ready to take a beta (unstable) release, and re-release it as stable, make sure that the beta version had a full release and has been played in the online lobby for at least a couple weeks, with no bugs reported against it and no non-cosmetic commits to it, before you re-release it as a stable (and yes, you will bump the version number in order not to confuse people).  
 
 ## About the TripleA Version Number:
@@ -49,7 +55,7 @@ The version number actually exists in 3 places, and must be changed in all 3 to 
 *	.ant.properties
   *	triplea.version=1_8_0_7
 *	changelog.txt
-  *	The top of the file is whatever version is current: Changes for 1.8.0.7
+  *	The top of the file is whatever version is current: Changes for 1.8.0.7  
 Change in all three, then assuming all previous steps have been good, Tag the release:
 ```
 git checkout -b release_1_8_0_7
@@ -106,7 +112,7 @@ If you are Mac OS:
 3.	`ant macRelease` and `ant zip` and `ant zipServer` and `ant zipSource` and `ant zipBots`
   1.	Again, copy these larger files out of the release directory into a new different temp directory.  You can also delete the server-zip, since we don’t need both.  
 
-Using SFTP, upload these to our sourceforge site: https://sourceforge.net/projects/triplea/files/  
+Using SFTP, upload these to our sourceforge site: https://sourceforge.net/projects/triplea/files/.  The settings to sftp it are host = `frs.sourceforge.net`, with your username and password.  The files will be located under `/home/pfs/project/triplea` (and `/home/pfs/project/tripleamaps/TripleA/`).
 Assuming your version number is 1.8.0.7, you will create a “1_8_0_7” and “1_8_0_7_extra_maps” directories, under the root “triplea” directory for a stable release, and under “TripleA_Unstable” for beta releases.  
   
 Unless you are rich and have both a Mac and Windows computers to release on, we will now need to find someone to release the version you were unable to.  
@@ -116,6 +122,40 @@ So, start a thread in the forum asking if someone can pretty please release the 
 That person can then upload the mac dmg (or windows exe’s) to either sourceforge or sendspace or somewhere, and you can download it and then upload it to sit beside all the other verions.  
 I also keep a backup copy in our other sourceforge project, TripleAMaps, so please upload all of these there as well: https://sourceforge.net/projects/tripleamaps/files/TripleA/  
 (Unlike maps, do not commit releases to the svn or git.  They are WAY too big.)  
+Contact Veqryn / Chris Duncan for any logins and authentication you need.  
 
 
-# Wait, we are not done yet.  We need to update the lobby server, the lobby and version properties files, the main website, and also create a forum post.  I’ll fill these details in tomorrow…
+## Creating the forum post, the latest_version.properties file:
+This can be started while you are waiting for someone to get the Mac dmg or Windows exe ready.  Just do not post anything to the forum until we are ready to release.  
+The forum post will be similar to past forum posts (example: http://tripleadev.1671093.n2.nabble.com/TripleA-1-8-0-5-Stable-has-been-released-tp7587305.html).  It is basically a notice to everyone that there is a new version, where to download it, and here are the cool features, bug fixes, and changes in it, etc.  Please use something close to the same format as previous posts.  
+The latest_version.properties file is a file that resides on the tripleawarclub.org web server (http://www.tripleawarclub.org/lobby/latest_version.properties) that controls what gets shown to users of older versions of triplea, when a new version of triplea is available.  This file is under version control of the TripleAMaps sourceforge svn, under `developer resources/triplea web/` (do not forget to commit changes).  The code that runs it can be found under games.strategy.engine.framework.GameRunner2.checkForLatestEngineVersionOut().  You can test out a copy of the properties file that you have uploaded by removing the checks to see if it has already been shown, and then iterate on the properties until they look the way you want them to.  The format is a .properties file format, which means each item on its own line, and no line breaks within an item.  The format is as follows:  
+1.	`LATEST=1.8.0.5` -> This should be updated to whatever the newest version is.  This is the key that will tell people on older versions that it is time to upgrade.
+2.	`SHOW_FROM=1.6.1.4` -> This controls how far back the ‘changelog’ that is shown to the player will go.  I generally like to have it go back about 2 year’s worth of changes or so.
+3.	`LINK=http://triplea.sourceforge.net/` and `LINK_ALT=http://sourceforge.net/projects/tripleamaps/files/TripleA/` -> The links given to the player for where to go download the latest version.
+4.	`CHANGELOG=https://svn.code.sf.net/p/triplea/code/trunk/triplea/changelog.txt` -> Link for where to go to see the full changelog (needs to be updated to point to github).
+5.	` NOTES_1.8.0.5=<b style="font-size:120%">TripleA 1.8.0.5</b> (2015-Jan-01) <br /><b>- Bug Fixes: </b><br />Savegame size increasing exponentially bug fixed…….`
+  1.	The `NOTES_x.x.x.x=<html>` are the individual release notes for each of the versions, in html form.  Please follow the pattern that has already been established.  
+
+The content for both will be quite similar, so I suggest doing both at the same time.  The main content is going to be a list of the new features, bugs, and changes.  To create this list, go take a look back through the changelog.  Any bug fixes that could have possibly affected the player should be listed.  Any changes to game rules or logic should be listed.  Any new major features should be listed.  Any new major refactorings or giant pieces of work that took forever to do should be listed.  Not everything in the changelog should be listed though, because we are only providing a summary to the end user, of things they care about.  
+Once you are ready to release, you will upload the latest_version.properties file to the web servers.  The file is actually located on 2 different web servers, that way if one goes down we have a backup.  You will upload it to both the `triplea.sourceforge.net` web server, and also so `tripleawarclub.org` web server.`  Do this by scp’ing, or using win-scp, to upload it to `/srv/www/ tripleawarclub.org/public_html/lobby/` on the `tripleawarclub.org` web server, and by using SFTP to upload to `web.sourceforge.net` with your username and password, and then our project’s files will be in location `/home/project-web/t/tr/triplea/htdocs/`.  Also go create the forum thread on the following 3 websites: http://tripleadev.1671093.n2.nabble.com/Announcements-f1671668.html (pin it, and make sure only the latest stable (and unstable if applicable) are pinned), http://www.axisandallies.org/forums/index.php?board=53.0, and http://www.tripleawarclub.org/modules/newbb/viewforum.php?forum=1.  
+
+
+## Update the website main page and news page, and point new versions to the lobby using the server_x.x.x.x.properties file:
+We need to update the website’s main page, and also the news page.  These two files are under source control of the TripleAMaps svn, under `developer resources/triplea web/`.  The two files are `TripleA` and `News`.  Follow the format provided and change the links and text to point to new version you are releasing.  If you are releasing an unstable version, please do not delete the links and text to the stable version, as we want to provide both, so just make a copy under the stable version and change that.  You will then need to upload these to the sourceforge web server for our main site.  To do so, use SFTP to upload to `web.sourceforge.net` with your username and password, and then our project’s files will be in location `/home/project-web/t/tr/triplea/htdocs/`.  Remember to commit changes back to the repo.  
+We control which versions access which online lobbies, using a server_x.x.x.x.properties file (example: `server_1.8.0.7.properties`).  These files are under source control of the TripleAMaps svn, under `developer resources/triplea web/lobby/`.  We generally only allow access to the lobby to the latest stable, unstable, and development versions.  In the past, we actually had different lobbies for each of these, however they were unified into a single lobby in late 2013, and games just show which version they are.  (If we ever break any of the API’s for the lobby, then we will need to have separate lobbies again, but hopefully we never have to do that.)  The fields for the server properties file are:
+1.	`HOST=<ip or domain>` -> This is the server that hosts our lobby.
+2.	`PORT=3303` -> This is the port which our lobby server is using.  If we have separate lobbies, they will be on different ports, but otherwise this number should always be 3303.
+3.	`MESSAGE=\nVeqryn welcomes you to the new …….` -> This is the message that will appear to users in the chat panel when they first join the lobby.  You will need to update this to reflect any changed version number and links.
+4.	`ERROR_MESSAGE=Please update by downloading newest version of TripleA: http://sourceforge.net/projects/triplea/files/` -> This is the error message that will be shown to users when they try to join the lobby with this version of triplea (based on the name of the file).  IF this is not empty, then the message will be shown.  IF it is empty, they will be allowed to join.  This is how we control access to the lobby, and keep everyone in the lobby using the same version (or couple versions) of triplea.  
+Once the new server property file is ready, you will need to upload it to both web servers.  The files are actually located on 2 different web servers, that way if one goes down we have a backup.  You will upload it to both the `triplea.sourceforge.net` web server, and also so `tripleawarclub.org` web server.`  Do this by scp’ing, or using win-scp, to upload it to `/srv/www/ tripleawarclub.org/public_html/lobby/` on the `tripleawarclub.org` web server, and by using SFTP to upload to `web.sourceforge.net` with your username and password, and then our project’s files will be in location `/home/project-web/t/tr/triplea/htdocs/`.  
+
+## Update the lobby bots and the lobby server jar.
+When uploading all these files to the tripleawarclub.org server, you must do so as the `triplea` user, otherwise you will need to chmod the files to be owned by the triplea user afterward.  It is easier and with fewer mistakes, to just all of the following as the triplea user.  
+Unless you have changed the lobby’s API in any way, or have updated one of the libraries used by it (derby), then updating the lobby server jar is unnecessary.  If you need to update the lobby server, scp the lobby server zip file you created easier to the tripleawarclub.org server, under directory `/home/triplea/`.  The `triplea _x_x_x_x_server.zip` will contain a folder called `triplea_x_x_x_x` (ex: triplea_1_8_0_7), and you want to unpack that directly into the home directory.  It will come in as `triplea_x_x_x_x`, which is bad because we need to separate the bots from the server, so rename the file to `triplea_x_x_x_x_server`.  If you are running multiple lobby servers at the same time, you will need to edit the `run-server.sh` file and change the port number.  Start a new screen session with `screen` and then run the server with `./run-server.sh`.  For additional details on managing the server, see the bunker forum section at http://www.tripleawarclub.org/modules/newbb/viewforum.php?forum=14.  You should also start up triplea locally and make sure you can join the new lobby server successfully.  
+Bots need to be updated to use the new version.  We have 2-4 bots running from tripleawarclub.org, and I usually have half of them running the latest stable, and half running the latest unstable, released versions (or all running the latest stable, if there is no unstable version out).  Scp the bot zip to tripleawarclub.org as the triplea user, to the triplea user’s home directory of `/home/triplea/`.  The `triplea_x_x_x_x_bots.zip`  will contain a folder called `triplea_x_x_x_x`, and you want to unpack that to the home directory, and then rename it to `triplea_x_x_x_x_bots` that way it does not conflict with the lobby server.  Remove the current run scripts from the new bots directory (ex: `rm -r triplea_1_8_0_7_bots/run-h*`), and then copy the current run scripts from the existing bots into the new bots directory (example: `cp -ravp triplea_1_8_0_5_bots/run-h* triplea_1_8_0_7_bots/`).  This is to keep the old bot’s settings (like their ports, their names, etc), because otherwise you’d have to update them yourself.  
+Now, before starting any bots, go ahead and update the maps the bots use.  `cd /home/triplea/maps_repo` then `svn update`.  Maps might come in that have errors in them, which you won’t know about until you run the bots.  If you run the bots and the bots say there are errors parsing any maps, then we need to stop and quit the bot, then go delete those maps.  
+After updating the maps, you should shutdown the old bots (or half of them, if we are unstable).  It is generally nice to let people know before we kill their game (without any way for them to save), so please log into the lobby server and alert anyone playing that they should save right away.  You can then use admin powers to remove the bots from the lobby or shut them down.  Run `screen -ls` to list all running screen sessions, and use `screen -r <pid>` to log into each screen session.  Warning: some of the screen sessions are the lobby/lobbies, and the rest are bots, so be careful which ones you shut down.  If the prompt inside the session begins with `>>>` then you are in a running lobby or bot.  If it is the default bash prompt, then nothing is currently running and you can `exit` this session to close it.  You can tell if your running session is a bot or lobby, by typing `help`; if the options are bot related then you are in a bot.  To close the bot, type `quit`, which will shut down the bot and exit out of the command script’s loop (then type `exit` to close the screen session).  
+To start up new bots, change directory into the new bot server directory, then type `screen`, which will start a new screen session.  Run one of the bot scripts with `./run-headless-game-host<x>.sh` where <x> is the bot number.  The bot should start without issues, and appear in the lobby server shortly after.  If any log messages show errors with maps, go delete those maps and then restart the bot.  Using a local triplea session, join the lobby then join the bot, and start a game to confirm it works.  
+
+
+# But wait there is more: Updating our partner sites, and updating Desura.
