@@ -5,6 +5,7 @@
 ## installation / user upgrades
   - old map saves can be loaded in new engines (lots of code benefits of doing this too)
   - faster upgrade / installation
+  - smaller download file size
 
 ## improving code base
   - modernizing development pipeline
