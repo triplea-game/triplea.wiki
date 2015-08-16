@@ -87,6 +87,7 @@ Before you begin building the releases, open up a copy of TripleA (any recent ve
     
 Now to build:  
 If you are Windows:  
+Before beginning, you will need to download Launch4J (http://launch4j.sourceforge.net/) and NSIS (http://nsis.sourceforge.net/).   Launch4J is not necessary to use every time, it purely for editing the triplea.exe file and what options it passes onto java and the triplea.jar, such as minimum java version, heap size, icon, etc.  NSIS creates the packaged installer for TripleA, and it is required that the nsis.exe be put on your system path before you can create the triplea windows installer.  
 1.	`ant release`  
   1.	This generates:  
     1.	zip for all platforms  
