@@ -1,8 +1,12 @@
 Java Code format is a slightly modified version of google code style:  http://google.github.io/styleguide/javaguide.html
 
-Code formatter (can be imported into eclipse and intelliJ) is checked in: https://github.com/triplea-game/triplea/blob/master/triplea_java_eclipse_format_style.xml
+- Use Unix style line endings, remove DOS line endings (^M) when you come across them.
 
-- Use Unix style line endings, remove DOS line endings (^M)
+
+Code formatter and cleanup template (can be imported into eclipse and intelliJ) is checked in: 
+- https://github.com/triplea-game/triplea/blob/master/triplea_java_eclipse_format_style.xml
+- https://github.com/triplea-game/triplea/blob/master/triplea_java_eclipse_cleanup.xml
+
 
 ### Format Discussions
 - https://github.com/triplea-game/triplea/issues/18
