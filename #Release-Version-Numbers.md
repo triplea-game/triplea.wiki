@@ -1,3 +1,14 @@
+## Change the version number
+The version number actually exists in 3 places, and must be changed in all 3 to match:  
+*	src/games/strategy/engine/EngineVersion.java  
+  *	public static final Version VERSION = new Version(1, 8, 0, 7);  
+*	.ant.properties  
+  *	triplea.version=1_8_0_7  
+*	changelog.txt  
+  *	The top of the file is whatever version is current: Changes for 1.8.0.7  
+Change in all three, then assuming all previous steps have been good, Tag the release:  
+
+
 ## About the TripleA Version Number:  
 The last step before tagging is to bump the version number.  
 This is non-trivial, and we have a very specific scheme we follow because it does affect a lot of things, such as loading old savegames.  
