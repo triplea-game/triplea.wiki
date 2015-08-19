@@ -1,22 +1,21 @@
 (note, push privileges required for most of these steps). Create a github issue `"<release-number> release"` with the following template:
-
 ```
-* [ ] [[#Release Version Numbers]]
-* [ ] [[#Release Tagging and Branching]]
-* [ ] [[#Release Building Artifacts]]
-* [ ] [[#Release Upload Artifacts]]
-* [ ] [[#Release Release Testing]]
-* [ ] [[#Release Create Forum Post and latest_version.properties]]
-* [ ] [[#Release Update Lobby Bots and Lobby]]
-* [ ] [[#Release Update Desura and Partners]]
+* [ ] [Update Version Number](https://github.com/triplea-game/triplea/wiki/_Release-Version-Numbers)
+* [ ] [Branching and Tagging](https://github.com/triplea-game/triplea/wiki/_Release-Tagging-and-Branching)
+* [ ] [Building Artifacts](http://github.com/triplea-game/triplea/wiki/_Release-Building-Artifacts)
+* [ ] [Upload Artifacts](https://github.com/triplea-game/triplea/wiki/_Release-Upload-Artifacts)
+* [ ] [Release Testing](https://github.com/triplea-game/triplea/wiki/_Release-Release-Testing)
+* [ ] [Forum post and latest_version.properties](https://github.com/triplea-game/triplea/wiki/_Release-Create-Forum-Post-and-latest_version.properties)
+* [ ] [Update Lobby Bots and Lobby](https://github.com/triplea-game/triplea/wiki/_Release-Update-Lobby-Bots-and-Lobby)
+* [ ] [Update Desura and Partners](https://github.com/triplea-game/triplea/wiki/_Release-Update-Desura-and-Partners)
 ```
 
-For convenience, here is the same list with click-able links:
-* [ ] [[#Release Version Numbers]]
-* [ ] [[#Release Tagging and Branching]]
-* [ ] [[#Release Building Artifacts]]
-* [ ] [[#Release Upload Artifacts]]
-* [ ] [[#Release Release Testing]]
-* [ ] [[#Release Create Forum Post and latest_version.properties]]
-* [ ] [[#Release Update Lobby Bots and Lobby]]
-* [ ] [[#Release Update Desura and Partners]]
+For convenience, the same list again with functional links:
+* [ ] [Update Version Number](https://github.com/triplea-game/triplea/wiki/_Release-Version-Numbers)
+* [ ] [Branching and Tagging](https://github.com/triplea-game/triplea/wiki/_Release-Tagging-and-Branching)
+* [ ] [Building Artifacts](http://github.com/triplea-game/triplea/wiki/_Release-Building-Artifacts)
+* [ ] [Upload Artifacts](https://github.com/triplea-game/triplea/wiki/_Release-Upload-Artifacts)
+* [ ] [Release Testing](https://github.com/triplea-game/triplea/wiki/_Release-Release-Testing)
+* [ ] [Forum post and latest_version.properties](https://github.com/triplea-game/triplea/wiki/_Release-Create-Forum-Post-and-latest_version.properties)
+* [ ] [Update Lobby Bots and Lobby](https://github.com/triplea-game/triplea/wiki/_Release-Update-Lobby-Bots-and-Lobby)
+* [ ] [Update Desura and Partners](https://github.com/triplea-game/triplea/wiki/_Release-Update-Desura-and-Partners)
