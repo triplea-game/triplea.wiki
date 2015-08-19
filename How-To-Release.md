@@ -1,7 +1,7 @@
-* [Bump Version Number] (#Release Version Numbers)
-* [Branch and Tag](#Release Tagging and Branching)
-* [Build Artifacts](#Release Building Artifacts)
-* [Release Testing] (#Release Release Testing)
-* [Create Forum Post and update latest_version.properties] (#Release Create Forum Post and latest_version.properties)
-* [Update lobby bots and Lobby] (#Release Update Lobby Bots and Lobby)
-* [Update Desura and Partners] (#Release Update Desura and Partners)
+* [[#Release Version Numbers]]
+* [[#Release Tagging and Branching]]
+* [[#Release Building Artifacts]]
+* [[#Release Release Testing]]
+* [[#Release Create Forum Post and latest_version.properties]]
+* [[#Release Update Lobby Bots and Lobby]]
+* [[#Release Update Desura and Partners]]
