@@ -1,4 +1,4 @@
-(note, push privileges required for most of these steps). Create a github issue `"<release-number> release"` with the following template:
+(note, push privileges required for most of these steps). Create a github issue `"Releasing: <release-number>"` with the following template:
 ```
 * [ ] [Update Version Number](https://github.com/triplea-game/triplea/wiki/_Release-Version-Numbers)
 * [ ] [Branching and Tagging](https://github.com/triplea-game/triplea/wiki/_Release-Tagging-and-Branching)
