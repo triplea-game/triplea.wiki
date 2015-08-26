@@ -1,4 +1,4 @@
-h3. Pain Items
+### Pain Items
 
 - Download time more than 20 minutes
   - large DL size, takes a long time to get the game
@@ -10,5 +10,5 @@ h3. Pain Items
   - user confusion over minor/major releases, users relaunching with 1.8.0.5 when they could play those games with the 1.8.0.7 engine. So sadly the nice feature of bundling old game engines and launching those automatically is well understood by users and not being used
 
 
-h3. Things we can do:
+### Things we can do:
 - compress size of sound files
