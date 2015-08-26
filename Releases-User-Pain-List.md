@@ -11,3 +11,4 @@
 
 ### Things we can do:
 - compress size of sound files
+- store games in a format that does not depend on the game engine. New game engines can then load and play old save games. (users get to take advantage of new features right away and we no longer need to bundle around legacy game engine)
