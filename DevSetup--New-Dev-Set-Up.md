@@ -13,8 +13,8 @@ Cygwin is a decent shell emulator for windows.
 
 
 ## Install and Config Git
-- Make sure when you install git on a windows computer, that you tell it to only use UNIX style line endings, including when checking out!
-- To ensure this, run this command after installing git: `git config --global core.autocrlf input`
+- Make sure when you install git on a windows computer, that you tell it not to add Carriage Returns to files that should not have them.
+- To ensure this, run this command after installing git: `git config --global core.autocrlf false`
 
 ## Cloning
 - First fork the main repo
