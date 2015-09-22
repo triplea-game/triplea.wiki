@@ -1,9 +1,7 @@
-Java Code format is a slightly modified version of google code style:  http://google.github.io/styleguide/javaguide.html
+- .gitattributes file enforces line endings
+-  reference the google java style when it comes to settling code style disputes: http://google.github.io/styleguide/javaguide.html
 
-- Use Unix style line endings, remove DOS line endings (^M) when you come across them.
-
-
-Code formatter and cleanup template (can be imported into eclipse and intelliJ) is checked in: 
+Code formatter and cleanup template (can be imported into eclipse and intelliJ):
 - https://github.com/triplea-game/triplea/blob/master/triplea_java_eclipse_format_style.xml
 - https://github.com/triplea-game/triplea/blob/master/triplea_java_eclipse_cleanup.xml
 
@@ -29,5 +27,4 @@ Code formatter and cleanup template (can be imported into eclipse and intelliJ) 
 6. Browse and select the Eclipse java formatter config file.
 
 ### Installing the formatter in eclipse
-Project preferences > Java > java format, import and select the eclipse format xml file.
-- TODO: these instructions are rough and from memory, remove this todo if these steps are accurate. 
+Project preferences > Java > java format, import and select the eclipse format xml file. (note, be sure you repeat this if the formatter ever changes to pick up any updates)
