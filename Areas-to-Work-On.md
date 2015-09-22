@@ -1,6 +1,7 @@
 ## source forge deprecation
   - website
   - installation links of where to get the install file
+  - migration of maps to github
 
 ## installation / user upgrades
   - old map saves can be loaded in new engines (lots of code benefits of doing this too)
@@ -9,22 +10,21 @@
 
 ## improving code base
   - modernizing development pipeline
+     - automated build of installation artifacts after pull requests are merged
   - removing unused or incomplete features
   - removing unnecessary complexity, simplify the necessary complexity
-  - regression testing
-  - add automated integration and or functional tests (large scope, higher level tests)
+  - add automated integration and functional tests
+  - improve unit test coverage
 
 ## gameplay efficiency improvements
   - pre-planning of purchases, purchases "templates"
-  - maybe pre-planning of combat moves
-  - lower latency network play (client game moves can take a long time to execute)
-  - faster battle calcing
+  - pre-planning of combat moves (mechanism for this not terribly clear)
+  - lower latency network play (client games can notice significant lag)
 
 ## game usability improvement on laptop
-(playing without a mouse or when right click is difficult is not so fun)
   - units are highlighed on hover, can be selected with space and then released with another space bar click
   - typing a number after moving a unit repeats the move "n" times where n == the number typed
-  - faster scrolling using arrow keys
+  - (shipped) faster scrolling using arrow keys
 
 ## game experience and controls
   - map download indicator
