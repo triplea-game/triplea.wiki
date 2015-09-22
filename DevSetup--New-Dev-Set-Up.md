@@ -1,14 +1,15 @@
 ### Install Dev Environment Requirements
 
-Github account: go to github.com and create an account. (strong recommendation to set up two factor authentication so that your account will remain secure)
+#### Github account: 
+go to github.com and create an account. (strong recommendation to set up two factor authentication so that your account will remain secure)
 
-Install:
+#### Local Install:
 - Git
 - Gradle (2.0+)
 - eclipse or intellij
 - something to run Git commands with if on windows (examples: cygwin, tortoiseGit, sourcetree)
 
-Configure:
+#### Git Configuration:
 - set up git author name and email
 - set up passwordless github access. Essentially you'll generate a private and public key, and you'll upload the public key to github.
   - https://github.com/saga-project/BigJob/wiki/Configuration-of-SSH-for-Password-less-Authentication
