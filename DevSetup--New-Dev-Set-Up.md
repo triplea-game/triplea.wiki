@@ -1,35 +1,33 @@
-At the end of this document you will be able to:
-- simulate a Travis build (local gradle build)
-- run an ant build (current build process but soon to be deprecated with gradle)
-- get set up in eclipse or intelliJ - import project, compile, run tests and run game
+### Install Dev Environment Requirements
 
-## Things you'll need
+Github account: go to github.com and create an account. (strong recommendation to set up two factor authentication so that your account will remain secure)
 
-- eclipse or intelliJ
-- github account
-- A shell with: git, ant
+Install:
+- Git
+- Gradle (2.0+)
+- eclipse or intellij
+- something to run Git commands with if on windows (examples: cygwin, tortoiseGit, sourcetree)
 
-Cygwin is a decent shell emulator for windows.
+Configure:
+- set up git author name and email
+- set up passwordless github access. Essentially you'll generate a private and public key, and you'll upload the public key to github.
+  - https://github.com/saga-project/BigJob/wiki/Configuration-of-SSH-for-Password-less-Authentication
+  - TODO: how does this change for windows? Add notes if there are any differences or remove this todo if none.
 
+### Fork the 'main' tripleA repostory
+Go here: https://github.com/triplea-game/triplea, click the "fork" button in the top right
 
-## Install and Config Git
-- Make sure when you install git on a windows computer, that you tell it not to add Carriage Returns to files that should not have them.
-- To ensure this, run this command after installing git: `git config --global core.autocrlf false`
+### Clone
+On your new repository page, there will be a link to clone your repo on the right. If the link begins with "https" you'll be prompted for passwords. If you set up passwordless, there will be a ssh option and the link will start with "git@.." (this is preferred, more convenient and secure)
 
-## Cloning
-- First fork the main repo
-- `git clone <repo-url-you-just-forked>`  (TODO: this can be better captured with hub commands)
+Go to your local git environment and run "git clone" and then the URL copied from git.
+
 
 ## Building
 
-Simply matter of running ant (compiles, tests, builds jar), or ./gradlew check (compiles and tests). Travis runs the gradle command and will be expanded to also build artifacts.
+Run this gradle command from the project root:
+$ gradle assemble
 
-```
-$ cd triplea-game
-$ ant
-$ ./gradlew check
-<placeholder, add commands to build gradle artifacts>
-```
 
 ## IDE Setup
 
