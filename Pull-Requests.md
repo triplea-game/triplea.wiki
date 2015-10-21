@@ -1,4 +1,4 @@
-## Items to Include in a Pull Request
+## Items to Include in a Pull Request (PR)
 - Description of what changed
   - To the extent possible, this should all be auto-filled from the commit comment. Use `commit --amend` to fix your comments until the auto-filled values look good.
 - Description of how the change was tested and some evidence of that
@@ -18,17 +18,17 @@ Let's say for example a reviewer has 20 minutes they can spend towards review. T
 
 Scenarios:
 
-#### The PR waiting for feedback from the author
+#### PR is waiting for feedback from the author
 Move on
 
-#### The PR is large and has yet to be looked at
+#### PR is large and has yet to be looked at
 Skim it over in 2 or 3 minutes. See if there is anything obviously wrong or any other quick initial feedback you can give the author. If there is anything you spot that needs to change, comment what and close the PR. Otherwise, comment that you'll return later to finish the review.
 
-#### The PR is large and has been skipped over once already
+#### PR is large and has been skipped over once already
 If the remainder of the 20 minutes is enough to finish reviewing it, then go for it, otherwise move on
 
-#### The PR is small and has yet to be looked at
+#### PR is small and has yet to be looked at
 Review it, or if you only have a couple of minutes left, come back later and start over.
 
-#### The PR is small and has already been passed over once
+#### PR is small and has already been passed over once
 This should ideally not happen, but if it does, review it if you have time.
