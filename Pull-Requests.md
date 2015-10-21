@@ -18,11 +18,8 @@ Let's say for example a reviewer has 20 minutes they can spend towards review. T
 
 Scenarios:
 
-#### The PR is relatively new and is waiting for feedback from the author
+#### The PR waiting for feedback from the author
 Move on
-
-#### The PR not new and is still waiting for feedback from the author
-Close it, nothing forces an author to ever update a PR again. A long queue represents its own overhead.
 
 #### The PR is large and has yet to be looked at
 Skim it over in 2 or 3 minutes. See if there is anything obviously wrong or any other quick initial feedback you can give the author. If there is anything you spot that needs to change, comment what and close the PR. Otherwise, comment that you'll return later to finish the review.
@@ -31,7 +28,7 @@ Skim it over in 2 or 3 minutes. See if there is anything obviously wrong or any 
 If the remainder of the 20 minutes is enough to finish reviewing it, then go for it, otherwise move on
 
 #### The PR is small and has yet to be looked at
-Review it, or if you only have a couple of minutes left, come back later and start over. If you find anything that must change, comment what and close the PR, otherwise merge it. Feel free to comment on things that could change. If there is something that probably should change, feel free to cut a tracking issue, assign it to the PR author, and link the PR request to indicate some outstanding items. Someone, preferably the reviewer, creating a check list of what those items are would be quite appropriate.
+Review it, or if you only have a couple of minutes left, come back later and start over.
 
 #### The PR is small and has already been passed over once
 This should ideally not happen, but if it does, review it if you have time.
