@@ -2,7 +2,7 @@
 - Description of what changed
   - To the extent possible, this should all be auto-filled from the commit comment. Use `commit --amend` to fix your comments until the auto-filled values look good.
 - Description of how the change was tested and some evidence of that
-- Any additional background that is not appropriate for a commit comment, perhaps some extra background links or what not.
+- Any additional background that is useful context but not appropriate for a commit comment
 
 ## Questions to ask when code reviewing
 - Does anything *have* to change in the PR for it to be accepted?
