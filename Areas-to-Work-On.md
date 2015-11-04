@@ -1,20 +1,26 @@
-## source forge deprecation
-  - website
-  - installation links of where to get the install file
+- Game version numbering: #104
+
+
+
+## Website
+  - direct download links of the installers
+
+## Maps
   - migration of maps to github
 
 ## installation / user upgrades
   - old map saves can be loaded in new engines (lots of code benefits of doing this too)
-  - faster upgrade / installation
   - smaller download file size
 
 ## improving code base
-  - modernizing development pipeline
-     - automated build of installation artifacts after pull requests are merged
-  - removing unused or incomplete features
-  - removing unnecessary complexity, simplify the necessary complexity
-  - add automated integration and functional tests
-  - improve unit test coverage
+  - fix eclipse compiler warnings
+  - remove unused or incomplete features (unnecessary code plugin can help with this, though serialization compatibility needs some work first)
+
+## Testing
+  - test the game rules are implemented correctly (difficult without a good bit of refactoring)
+  - improve test coverage
+     - more unit tests, need functional high level tests as well.
+     - add something to the deployment pipeline to publish a coverage report after merges have been done
 
 ## gameplay efficiency improvements
   - pre-planning of purchases, purchases "templates"
