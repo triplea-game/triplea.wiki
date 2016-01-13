@@ -23,3 +23,36 @@ Last thing to note about backwards compatibility: We include a folder called ‘
 Because micro number changes do not matter for savegames, version 1.7.0.5 of triplea can open 1.7.0.3 and 1.7.0.2 and 1.7.0.1 savegames (and of course can not open 1.7.1.x or 1.6.x.x, etc).  This means that we do not need to include every single triplea release in the ‘old’ directory, we only need the ‘latest’ triplea release for any given major.minor.point combination.  
 So, to give a full example:  
 Our last release (and current version number) was 1.8.0.7, but after several months, we decide to remove several fields in the ‘Unit’ object, and add several more that require non-null values at all times.  Adding fields usually does not break savegame compatibility as long as a null value is acceptable, but removing or renaming fields will definitely mess things up.  Because of this, we bump our version number up to 1.8.1.0 immediately (even).  We then find a copy of the previous version’s jar file and rename it to “triplea_1_8_0_7.jar” and put it into the ‘old’ directory and commit.  Several more months of coding go by, and we decide to release a beta (unstable) version for testing, with the idea that if no bugs are found we will quickly move to make a stable version (because we dislike beta versions that do not quickly become stable, because that splits the lobby users up into different versions for too long a time).  All our tests and steps above pass, so we then bump the version to 1.8.1.1 (odd) because it is a release.  
+
+## Future Version Numbers
+
+
+```
+1.8.0.12 = test release compatible with 1.8.0.11
+1.8.0.12(.build) = development build after 1.8.0.12 
+1.8.0.13 = stable release compatible with 1.8.011
+1.8.0.14 = test release compatible with 1.8.0.11
+1.8.0.15 = stable release compatible with 1.8.011
+1.8.0.16 = test release compatible with 1.8.0.11
+1.8.0.17 = stable release compatible with 1.8.011
+1.9.0(.0) = first release where save games are not compatible with 1.8.0.11
+1.9.0(.build) = first development release after 1.9.0(.0)
+1.9.1(.0) = next release still compatible with 1.9.0 save games
+1.9.1(.build) = first development build after 1.9.1.0
+1.9.2(.0) = next release compatible with 1.9.0
+1.9.2(.build) = development release
+1.9.3(.0) = next release compatible with 1.9.0
+1.9.3(.build) = development release
+1.10.0 = next release that breaks save games
+1.10.1 = release compatible with 1.10.0
+1.10.2 = release compatible with 1.10.0
+1.11.0 = save games broken
+1.11.1 = release compatible with 1.11.0
+2(.0) = first release where saves are encoded in a cross-engine format
+2(.build) = first development release after 2.0
+3(.0) = next release 
+3(.build) = development release
+4(.0) = next release
+4(.build) = development release
+```
+#323 for some background reading
