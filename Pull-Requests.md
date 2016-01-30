@@ -1,8 +1,8 @@
 ## Items to Include in a Pull Request
-- Description of what changed
-  - To the extent possible, this should all be auto-filled from the commit comment. Use `commit --amend` to fix your comments until the auto-filled values look good.
-- Description of how the change was tested and some evidence of that
-- Any additional background that is useful context but not appropriate for a commit comment
+- Description of what changed and why, this should come auto-filled from the commit message
+- How to test
+- Description of what refactoring was done, calling out as well what refactoring was not done
+
 
 ## Questions to ask when code reviewing
 - Does anything *have* to change in the PR for it to be accepted?
