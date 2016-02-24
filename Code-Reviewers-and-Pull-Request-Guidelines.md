@@ -1,5 +1,4 @@
-This page describes the roles in a PR
-
+This page describes the roles in a Pull Request (PR), guidelines for what is expected from code reviewers, how to become one, and guidelines of what is expected from someone that submits code.
 
 ### Code contributor:
 -  will be just that, the person that submits a PR.
