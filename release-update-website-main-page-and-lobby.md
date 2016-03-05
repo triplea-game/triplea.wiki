@@ -1,5 +1,9 @@
-## Update the website main page and news page, and point new versions to the lobby using the server_x.x.x.x.properties file:  
+## Update the website main page and news page
+
 We need to update the website’s main page, and also the news page.  These two files are under source control of the TripleAMaps svn, under `developer resources/triplea web/`.  The two files are `TripleA` and `News`.  Follow the format provided and change the links and text to point to new version you are releasing.  If you are releasing an unstable version, please do not delete the links and text to the stable version, as we want to provide both, so just make a copy under the stable version and change that.  You will then need to upload these to the sourceforge web server for our main site.  To do so, use SFTP to upload to `web.sourceforge.net` with your username and password, and then our project’s files will be in location `/home/project-web/t/tr/triplea/htdocs/`.  Remember to commit changes back to the repo.  
+
+## Point new versions to the lobby using the server_x.x.x.x.properties file:  
+
 We control which versions access which online lobbies, using a server_x.x.x.x.properties file (example: `server_1.8.0.7.properties`).  These files are under source control of the TripleAMaps svn, under `developer resources/triplea web/lobby/`.  We generally only allow access to the lobby to the latest stable, unstable, and development versions.  In the past, we actually had different lobbies for each of these, however they were unified into a single lobby in late 2013, and games just show which version they are.  (If we ever break any of the API’s for the lobby, then we will need to have separate lobbies again, but hopefully we never have to do that.)  The fields for the server properties file are:  
 1.	`HOST=<ip or domain>` -> This is the server that hosts our lobby.  
 2.	`PORT=3303` -> This is the port which our lobby server is using.  If we have separate lobbies, they will be on different ports, but otherwise this number should always be 3303.  
