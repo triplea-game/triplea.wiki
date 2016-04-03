@@ -7,6 +7,7 @@ This page describes the roles in a Pull Request (PR), guidelines for what is exp
 - describe functional changes
 - describe how to test the change
 - describe refactoring that was done
+- if UI changes were made, include screen shots giving an overview of how things look
 
 ### Code reviewer role:
 -  would have write access
