@@ -1,9 +1,9 @@
-- .gitattributes file enforces line endings
--  reference the google java style when it comes to settling code style disputes: http://google.github.io/styleguide/javaguide.html
-
 Code formatter and cleanup template (can be imported into eclipse and intelliJ):
 - https://github.com/triplea-game/triplea/blob/master/triplea_java_eclipse_format_style.xml
 - https://github.com/triplea-game/triplea/blob/master/triplea_java_eclipse_cleanup.xml
+
+- .gitattributes file enforces line endings
+-  reference the google java style when it comes to settling code style disputes: http://google.github.io/styleguide/javaguide.html
 
 
 ### Format Discussions
