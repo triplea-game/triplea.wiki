@@ -1,3 +1,5 @@
+** Deprecated Page ** Anything still to be done here should be converted to a feature request issue.
+
 - Game version numbering: #104
 
 
