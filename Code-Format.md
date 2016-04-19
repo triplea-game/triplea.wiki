@@ -1,14 +1,22 @@
-Code formatter and cleanup template (can be imported into eclipse and intelliJ):
+When discussing formatting, please keep in mind:
+- https://en.wikipedia.org/wiki/Law_of_triviality
+- http://bikeshed.com/
+- The goal of formatting/conventions is to add healthy constraints to how code is written. This is to benefit people reading code allowing them to make valid assumptions.
+
+### Format
+Please import these IDE formatter templates:
 - https://github.com/triplea-game/triplea/blob/master/triplea_java_eclipse_format_style.xml
 - https://github.com/triplea-game/triplea/blob/master/triplea_java_eclipse_cleanup.xml
 
 
-Additional notes:
-- .gitattributes file enforces line endings
--  reference the google java style when it comes to settling code style disputes: http://google.github.io/styleguide/javaguide.html
+For the most part, following Google java style: http://google.github.io/styleguide/javaguide.html. Disagreements in formatting can be resolved by looking to the style guide.
 
 
-### Format Discussions
+### Line Endings
+- use LF line endings for java files
+- avoid using CRLF unless there is a pretty solid reason. For example, if it is known that many people are using notepad to open text files on a regular basis. In that case CRLF is nice for notepad. From a coding point of view we likely should try to present a UI to prevent users from having to manipulate text files. 
+
+### Some Previous Format Discussions
 - https://github.com/triplea-game/triplea/issues/18
 - https://github.com/triplea-game/triplea/issues/19
 
