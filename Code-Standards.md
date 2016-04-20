@@ -1,3 +1,8 @@
+### Use the code formatter
+
+- https://github.com/triplea-game/triplea/wiki/Code-Format
+
+
 ### DRY - do not repeat yourself
 
 - https://en.wikipedia.org/wiki/Don%27t_repeat_yourself
