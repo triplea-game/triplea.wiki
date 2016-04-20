@@ -1,3 +1,9 @@
+### DRY - do not repeat yourself
+
+- https://en.wikipedia.org/wiki/Don%27t_repeat_yourself
+
+Avoid copy/paste code, repetitious code.
+
 
 ### Spell out variable names
 
