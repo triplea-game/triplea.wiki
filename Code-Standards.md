@@ -50,3 +50,9 @@ Note:
 - the `@mock` variable declaration, allows you to use an object without actually constructing it
 - the staticly imported method calls that define the behavior of the mock: 
    `when(mockGameData.getGameVersion()).thenReturn(mockVersion);`
+
+### Prefer to use library implementations when available
+- First use a `java.lang` feature if there is one to accomplish your task
+- Failing that we have guava, apache commons that have a lot of library functions
+
+Historically new dependencies are not eagerly added. New libraries likely deserve some discussion before they are added.
