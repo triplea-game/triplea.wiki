@@ -1,6 +1,8 @@
 
 ### Spell out variable names
-Do not do this:
+
+
+Instead of:
 ```
 void foo(Unit u, Attachment a, int b) {
  if( b > 0 ) ...
@@ -8,10 +10,16 @@ void foo(Unit u, Attachment a, int b) {
 }
 ```
 
-Do this:
+Prefer:
+```
+void foo(Unit unit, Attachment attachment, int count) {
+ if( count > 0 ) ...
+ :
+}
+```
 
 
-A person is only able to remember about 7 things at once, using one of those memory slots to remember that r1 maps to 'round', and 'arg0' maps to quitEvent, and 'arg1' maps to quitResponse, and remembering where method was called, which method we are in, and a human mind is about at capacity already. Any further code and we'll have to do a code lookup to remind ourselves what arg0 means. 
+It's good to keep in mind that a human being can only remember so many things at once, around 7. If a person has to remember both what args "a" and "b" mean, that is already 2 out of 7. Chances are good a person will soon need to scroll back up the page to remind themselves of what "a" and "b" meant as they read through more code. One trick is to see if you can read code in one continuous downward pass and it all mostly make sense. The having to scan back and forth, searching for things, is one relatively sure sign that code will be more difficult to maintain and understand. This makes adding new code more difficult, since often we first seek to first understand the existing code.
 
 
 
