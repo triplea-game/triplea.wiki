@@ -56,3 +56,6 @@ Note:
 - Failing that we have guava, apache commons that have a lot of library functions
 
 Historically new dependencies are not eagerly added. New libraries likely deserve some discussion before they are added.
+
+### Do not use nulls
+Use empty collection types (empty set, empty list), or Optional instead
