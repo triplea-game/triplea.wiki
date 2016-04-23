@@ -1,4 +1,0 @@
-
-A number of utility git functions can be found here: https://github.com/DanVanAtta/linux_tools/tree/master/bin
-
-Of those, git_rebranch, git_squash are relatively useful. Otherwise to pull apart PRs I use "git rebase -i", then I move independent commits to the very top of the stack, this way I know if there any merge conflicts. Then 'git rebase --abort' in case anything went wrong. Also important to be sure you push your branch to remote first as well so you can get your work back in case the rebase is messed up. Then once I know which commits are independent, I'll remove them from the PR (using git rebase -i, simply delete the line with the commit), then will do a 'git_rebranch' to check out a new branch from master, then would use `git cherry-pick <commit SHA1> <commit SHA2> ..` to create teh new branch.
