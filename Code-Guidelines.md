@@ -1,4 +1,11 @@
-### Use the code formatter
+For information about the PR / code review process, please see: https://github.com/triplea-game/triplea/wiki/Code-Reviewers-and-Pull-Request-Guidelines
+
+This is a technical page about coding standards, things that are likely to get called out in PRs when spotted. These are also guidelines, roughly agreed upon, allowing us to skip over the trivial things and focus more on the important.
+
+
+## Java Code Standards
+
+### Please Use the code formatter
 
 - https://github.com/triplea-game/triplea/wiki/Code-Format
 
@@ -56,7 +63,7 @@ Note:
 - the staticly imported method calls that define the behavior of the mock: 
    `when(mockGameData.getGameVersion()).thenReturn(mockVersion);`
 
-### Prefer to use library implementations when available
+### Prefer to use library implementations when available (do not re-invent the wheel)
 - First use a `java.lang` feature if there is one to accomplish your task
 - Failing that we have guava, apache commons that have a lot of library functions
 
