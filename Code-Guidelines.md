@@ -44,7 +44,9 @@ It's good to keep in mind that a human being can only remember so many things at
 - `for(int i`
 - one liner lambda 
 
+###Use consistent Naming
 
+Write TripleA wit a capitol 'A', and stay with the Java Code Standard (e.g. variable names lowercase, constants uppercase, class names start with a capitol letter etc.)
 
 ### Prefer to use mock objects from a library, rather than creating our own
 
