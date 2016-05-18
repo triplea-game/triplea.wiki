@@ -74,6 +74,9 @@ Historically new dependencies are not eagerly added. New libraries likely deserv
 ### Do not use nulls
 Use empty collection types (empty set, empty list), or Optional instead
 
+### Deprecate Correctly
+When you have a good reason to derecate a method or complete class, add both - a @Deprecated annotation _and_ a @deprecated documentation in the javadocs
+
 ### Handle exceptions completely
 - `ClientLogger` is a utility class to log errors. Can be used as: `ClientLogger.logError(e)`
 - Always log surrounding context, if there are any args or relevant values, log them, for example:
