@@ -6,3 +6,13 @@ Now, before starting any bots, go ahead and update the maps the bots use.  `cd /
 After updating the maps, you should shutdown the old bots (or half of them, if we are unstable).  It is generally nice to let people know before we kill their game (without any way for them to save), so please log into the lobby server and alert anyone playing that they should save right away.  You can then use admin powers to remove the bots from the lobby or shut them down.  Run `screen -ls` to list all running screen sessions, and use `screen -r <pid>` to log into each screen session.  Warning: some of the screen sessions are the lobby/lobbies, and the rest are bots, so be careful which ones you shut down.  If the prompt inside the session begins with `>>>` then you are in a running lobby or bot.  If it is the default bash prompt, then nothing is currently running and you can `exit` this session to close it.  You can tell if your running session is a bot or lobby, by typing `help`; if the options are bot related then you are in a bot.  To close the bot, type `quit`, which will shut down the bot and exit out of the command script’s loop (then type `exit` to close the screen session).  
 To start up new bots, change directory into the new bot server directory, then type `screen`, which will start a new screen session.  Run one of the bot scripts with `./run-headless-game-host<x>.sh` where <x> is the bot number.  The bot should start without issues, and appear in the lobby server shortly after.  If any log messages show errors with maps, go delete those maps and then restart the bot.  Using a local triplea session, join the lobby then join the bot, and start a game to confirm it works.  You can see more information about managing bots here: http://www.tripleawarclub.org/modules/newbb/viewforum.php?forum=14  
 Once this is done, you have officially released TripleA!  
+
+
+### Install of v1.9.0.0 lobby
+
+```
+ wget https://github.com/triplea-game/triplea/releases/download/1.9.0.0.2375/triplea-1.9.0.0.2375-server.zip
+ unzip -d triplea_1_9_0_0_2375_lobby triplea-1.9.0.0.2375-server.zip
+ cp triplea_1_8_0_5_lobby/run-server.sh triplea_1_9_0_0_2375_lobby/
+ sed -i 's/port=3303/3304/' triplea_1_9_0_0_2375_lobby/run-server.sh
+```
