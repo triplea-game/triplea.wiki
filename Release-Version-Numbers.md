@@ -1,8 +1,7 @@
 ## Change the version number
 
-The version number actually exists in 2 places:
+The version number exists in 1 place:
 * https://github.com/triplea-game/triplea/blob/master/game_engine.properties
-* Travis environment variable, in the travis build, go to settings (need write permission repo to view the settings), and re-add the BUILD_NUMBER variable with an updated value.
 
 
 ## About the TripleA Version Number:  
