@@ -1,12 +1,8 @@
 ## Change the version number
-The version number actually exists in 3 places, and must be changed in all 3 to match:  
-*	src/games/strategy/engine/EngineVersion.java  
-  *	public static final Version VERSION = new Version(1, 8, 0, 7);  
-*	.ant.properties  
-  *	triplea.version=1_8_0_7  
-*	changelog.txt  
-  *	The top of the file is whatever version is current: Changes for 1.8.0.7  
-Change in all three, then assuming all previous steps have been good, Tag the release:  
+
+The version number actually exists in 2 places:
+* https://github.com/triplea-game/triplea/blob/master/game_engine.properties
+* Travis environment variable, in the travis build, go to settings (need write permission repo to view the settings), and re-add the BUILD_NUMBER variable with an updated value.
 
 
 ## About the TripleA Version Number:  
