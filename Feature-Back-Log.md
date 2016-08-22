@@ -3,3 +3,4 @@
 - Simplify PBF end turn buttons: https://github.com/triplea-game/triplea/issues/232
 - copy/paste button to move unit lists between battle calculator windows: https://github.com/triplea-game/triplea/issues/247
 - Add game status feedback when AI is calculating: https://github.com/triplea-game/triplea/issues/299
+- Battle Screen - left hand phases clickable to view battle history: https://github.com/triplea-game/triplea/issues/301
