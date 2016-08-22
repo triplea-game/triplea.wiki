@@ -1,2 +1,4 @@
 - Perf Console remembers it was closed -  https://github.com/triplea-game/triplea/issues/681
 - Fix the lag caused by new players joining in-progress lobby games: https://github.com/triplea-game/triplea/issues/677
+- Simplify PBF end turn buttons: https://github.com/triplea-game/triplea/issues/232
+- copy/paste button to move unit lists between battle calculator windows: https://github.com/triplea-game/triplea/issues/247
