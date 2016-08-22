@@ -5,3 +5,4 @@
 - Add game status feedback when AI is calculating: https://github.com/triplea-game/triplea/issues/299
 - Battle Screen - left hand phases clickable to view battle history: https://github.com/triplea-game/triplea/issues/301
 - PBF / PBEM - need indication when the game play is connected to a verified dice roller: https://github.com/triplea-game/triplea/issues/310
+- Unmute directly on the game hosting screen, allows for the lobby to be muted but the sound to be enabled on the game hosting screen: https://github.com/triplea-game/triplea/issues/417
