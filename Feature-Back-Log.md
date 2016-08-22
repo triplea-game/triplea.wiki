@@ -1,2 +1,2 @@
 - Perf Console remembers it was closed -  https://github.com/triplea-game/triplea/issues/681
-
+- Fix the lag caused by new players joining in-progress lobby games: https://github.com/triplea-game/triplea/issues/677
