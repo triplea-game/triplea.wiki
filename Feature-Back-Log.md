@@ -7,3 +7,5 @@
 - PBF / PBEM - need indication when the game play is connected to a verified dice roller: https://github.com/triplea-game/triplea/issues/310
 - Unmute directly on the game hosting screen, allows for the lobby to be muted but the sound to be enabled on the game hosting screen: https://github.com/triplea-game/triplea/issues/417
 - PBEM in-game connect/disconnect from dice roller button: https://github.com/triplea-game/triplea/issues/641
+- Game usability, larger game text: https://github.com/triplea-game/triplea/issues/674
+- Zoom map in above 100%: https://github.com/triplea-game/triplea/issues/674
