@@ -1,0 +1,14 @@
+Below is a list of features that have been discussed and have been sitting on the backlog. Any of these topics can be discussed in more detail in a new issue, or re-opening an existing one.
+
+- Perf Console remembers it was closed -  https://github.com/triplea-game/triplea/issues/681
+- Fix the lag caused by new players joining in-progress lobby games: https://github.com/triplea-game/triplea/issues/677
+- Simplify PBF end turn buttons: https://github.com/triplea-game/triplea/issues/232
+- copy/paste button to move unit lists between battle calculator windows: https://github.com/triplea-game/triplea/issues/247
+- Add game status feedback when AI is calculating: https://github.com/triplea-game/triplea/issues/299
+- Battle Screen - left hand phases clickable to view battle history: https://github.com/triplea-game/triplea/issues/301
+- PBF / PBEM - need indication when the game play is connected to a verified dice roller: https://github.com/triplea-game/triplea/issues/310
+- Unmute directly on the game hosting screen, allows for the lobby to be muted but the sound to be enabled on the game hosting screen: https://github.com/triplea-game/triplea/issues/417
+- PBEM in-game connect/disconnect from dice roller button: https://github.com/triplea-game/triplea/issues/641
+- Game usability, larger game text: https://github.com/triplea-game/triplea/issues/674
+- Zoom map in above 100%: https://github.com/triplea-game/triplea/issues/674
+- Keep rolling until someone hits" button in combats: https://github.com/triplea-game/triplea/issues/712
