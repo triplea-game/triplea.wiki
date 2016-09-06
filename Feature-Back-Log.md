@@ -12,3 +12,4 @@ Below is a list of features that have been discussed and have been sitting on th
 - Game usability, larger game text: https://github.com/triplea-game/triplea/issues/674
 - Zoom map in above 100%: https://github.com/triplea-game/triplea/issues/674
 - Keep rolling until someone hits" button in combats: https://github.com/triplea-game/triplea/issues/712
+- Handle infrastructure placement better: https://github.com/triplea-game/triplea/issues/211
