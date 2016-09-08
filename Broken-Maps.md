@@ -1,4 +1,11 @@
-A list of maps that are in: triplea-maps org - https://github.com/triplea-maps
-But are not in: triplea_maps.yaml  - https://github.com/triplea-game/triplea/blob/master/triplea_maps.yaml)
+A list of maps that are in: 
+ - triplea-maps org - https://github.com/triplea-maps
+But are not in: 
+  - triplea_maps.yaml  - https://github.com/triplea-game/triplea/blob/master/triplea_maps.yaml)
 
-- pacific 1942  https://github.com/triplea-maps/pacific_1942
+Maps listed here need to be manually installed. Head to the repo, click 'clone or download'. Use the clone link and clone directly to your maps folder, or download the zip and copy that to your maps folder.
+
+
+### Broken and Abandoned Maps
+- https://github.com/triplea-maps/pacific_1942
+- https://github.com/triplea-maps/caravan
