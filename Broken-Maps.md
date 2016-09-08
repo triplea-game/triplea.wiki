@@ -3,7 +3,7 @@ A list of maps that are in:
 But are not in: 
   - triplea_maps.yaml  - https://github.com/triplea-game/triplea/blob/master/triplea_maps.yaml)
 
-Maps listed here need to be manually installed. To install manually: head to the repo, click 'clone or download'. Use the clone link and clone directly to your maps folder, or download the zip and copy that to your maps folder.
+Maps listed here need to be manually installed. To install manually: click the repo link below, click 'clone or download'. Use the clone link and clone directly to your maps folder, or download the zip and copy that to your maps folder.
 
 
 ### Broken and Abandoned Maps
