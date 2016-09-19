@@ -13,3 +13,7 @@ Below is a list of features that have been discussed and have been sitting on th
 - Zoom map in above 100%: https://github.com/triplea-game/triplea/issues/674
 - Keep rolling until someone hits" button in combats: https://github.com/triplea-game/triplea/issues/712
 - Handle infrastructure placement better: https://github.com/triplea-game/triplea/issues/211
+
+### Maps Process
+
+- Remove version number from the triplea_maps.yaml file (https://github.com/triplea-game/triplea/issues/1236). Have the game check each map repo for the time of the last update.
