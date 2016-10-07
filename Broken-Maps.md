@@ -9,3 +9,5 @@ Maps listed here need to be manually installed. To install manually: click the r
 ### Broken and Abandoned Maps
 - https://github.com/triplea-maps/pacific_1942
 - https://github.com/triplea-maps/caravan
+- https://github.com/triplea-maps/world_at_war_pbem
+- https://github.com/triplea-maps/world_at_war-skin_sneak
