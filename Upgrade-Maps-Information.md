@@ -4,7 +4,7 @@ A list of (case sensitive) changes, to upgrade a map from a TripleA version to a
 (old:new)  
 Note: The following list covers all basic upgrade cases for maps, but it may not upgrade "Property" options (playerProperty, unitProperty...) of already deprecated items.  
 Note: Before applying the changes below (assuming you do it with a simple replace), you should make sure to not have unnecessary spaces inside angle brackets (chevrons).  
-Note: Some items are not validated; thus, if your game plays on 1.9.0.1, this doesn't necessarily mean that you correctly upgraded it.  
+Note: Some items are not validated; thus, if your game plays on 1.9.0.0.3266, this doesn't necessarily mean that you correctly upgraded it.  
 
 ### Set:
 
