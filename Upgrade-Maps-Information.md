@@ -1,4 +1,4 @@
-A list of (case sensitive) changes, to make a map correctly playable from a TripleA version to another one
+A list of (case sensitive) changes, to upgrade a map from a TripleA version to another one.
 
 ## Upgrade from 1.8.0.9 to 1.9.0.0.3266  
 (old:new)  
@@ -63,7 +63,7 @@ Change all sounds inside "/sounds" from "wav" to "mp3" format.
 **Procedural alternatives:**
 
 For a more defined change, instead of the aforementioned:  
-attatchment:attachment  
+`attatchment`:`attachment`  
 you can change:  
 `attatchmentList`:`attachmentList`  
 `<attatchment`:`<attachment`  
@@ -82,7 +82,7 @@ you can change:
 
 **Note:**
 
-The following xml codes, as being properties, are not validated (if you leave them, the game will play, but they will set nothing in the engine) (it is suggested you double check you haven't them anymore):  
+The following xml codes, as being properties, are not validated (if you leave them, the game will play, but they will set nothing in the engine) (it is suggested you double check you don't have them anymore):  
 `="Battleships repair at end of round"`  
 `="Battleships repair at beginning of round"`  
 `="Naval Bombard Casualties Return Fire Restricted"`  
