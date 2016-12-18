@@ -42,3 +42,8 @@ Indicates a major problem we should fix
 ###  WarClub Project
 Grouping label for 'warclub project'. Essentially a project to consolidate and improve our website(s). As part of this, we need to make a few decisions about where various infrastructure components will go.
 
+
+## Issue labeling discussions and tickets
+
+* https://github.com/triplea-game/triplea/issues/1059
+* https://github.com/triplea-game/triplea/issues/1391
