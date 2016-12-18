@@ -36,8 +36,8 @@ Indicates a topic that is related just to process. The ticket will talk about th
 ### UI Related
 Ticket is related to the in-game graphics (user interface). Things like, 'button is in wrong location', or 'text size is small'.
 
-### Urgent
-Indicates a major problem we should fix
+### Major Bug
+Indicates a high impacting bug, something we probably should fix before other bugs. For these issues, we cannot do something important, or the game is unplayable/corrupted.
 
 ###  WarClub Project
 Grouping label for 'warclub project'. Essentially a project to consolidate and improve our website(s). As part of this, we need to make a few decisions about where various infrastructure components will go.
