@@ -14,6 +14,7 @@ Waiting state before closing a problem to verify the issue has been addressed. T
 Marks an issue where the outcome is a discussion. There might be a decision to be made, more information desired, or a brain storming session about how a feature or process should work.
 
 ### Feature Backlog
+A request for a new feature or an enhancement to existing functionality.
 
 ### Game Rules/Play
 Tag to indicate the issue is about game rules, the mechanics of how the game is played.
