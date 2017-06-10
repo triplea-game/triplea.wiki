@@ -14,6 +14,7 @@ Below is a list of features that have been discussed and have been sitting on th
 - Keep rolling until someone hits" button in combats: https://github.com/triplea-game/triplea/issues/712
 - Handle infrastructure placement better: https://github.com/triplea-game/triplea/issues/211
 - Canal Attachment Improvements: https://github.com/triplea-game/triplea/issues/344
+- Scrape map README.md for doawnload description: https://github.com/triplea-game/triplea/issues/867
 
 ### Maps Process
 
