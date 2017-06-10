@@ -14,7 +14,13 @@ Below is a list of features that have been discussed and have been sitting on th
 - Keep rolling until someone hits" button in combats: https://github.com/triplea-game/triplea/issues/712
 - Handle infrastructure placement better: https://github.com/triplea-game/triplea/issues/211
 - Canal Attachment Improvements: https://github.com/triplea-game/triplea/issues/344
+- Allow for generic nation color: https://github.com/triplea-game/triplea/issues/925
+- Idle timer next to player names in multiplayer: https://github.com/triplea-game/triplea/issues/821
 - Scrape map README.md for doawnload description: https://github.com/triplea-game/triplea/issues/867
+- Idle timer next to player names in multiplayer: https://github.com/triplea-game/triplea/issues/821
+- Save Game Manager UI: https://github.com/triplea-game/triplea/issues/686
+- Back button on place units phase: https://github.com/triplea-game/triplea/issues/1025
+
 
 ### Maps Process
 
