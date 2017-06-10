@@ -20,7 +20,8 @@ Below is a list of features that have been discussed and have been sitting on th
 - Idle timer next to player names in multiplayer: https://github.com/triplea-game/triplea/issues/821
 - Save Game Manager UI: https://github.com/triplea-game/triplea/issues/686
 - Back button on place units phase: https://github.com/triplea-game/triplea/issues/1025
-
+- Lobby Game Stats + User Profile Pages: https://github.com/triplea-game/triplea/issues/1042
+- Fullscreen MapPanel: https://github.com/triplea-game/triplea/issues/639
 
 ### Maps Process
 
