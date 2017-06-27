@@ -29,7 +29,3 @@ Below is a list of features that have been discussed and have been sitting on th
 - Back button on place units phase: https://github.com/triplea-game/triplea/issues/1025
 - Lobby Game Stats + User Profile Pages: https://github.com/triplea-game/triplea/issues/1042
 - Fullscreen MapPanel: https://github.com/triplea-game/triplea/issues/639
-
-### Maps Process
-
-- Remove version number from the triplea_maps.yaml file (https://github.com/triplea-game/triplea/issues/1236). Have the game check each map repo for the time of the last update.
