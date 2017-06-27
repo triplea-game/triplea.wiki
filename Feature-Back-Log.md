@@ -1,3 +1,10 @@
+*deprecated page*
+
+This is an old list of feature requests and ideas. To see the latest go to the forums: https://forums.triplea-game.org/category/42/feature-requests-and-ideas
+
+Also look for ice-boxed feature request issues that were closed, that is another set of feature requests: https://github.com/triplea-game/triplea/issues?q=label%3A%22ice+box+-+revisit+later%22+is%3Aclosed
+
+
 Below is a list of features that have been discussed and have been sitting on the backlog. Any of these topics can be discussed in more detail in a new issue, or re-opening an existing one.
 
 - Perf Console remembers it was closed -  https://github.com/triplea-game/triplea/issues/681
