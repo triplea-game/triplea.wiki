@@ -9,7 +9,7 @@ TripleA_1.9.0.7029_unix.sh: OK
 
 You must ensure "OK" is printed, otherwise the binary was corrupted or modified by a malicious third-party.
 
-The `--ignore-missing` switch is recommended because it is likely you will download only a single binary file from the release (e.g. the installer for your platform).  The checksum file contains an entry for _every_ file in the release, and, without this switch, the checksum tool will report a warning for each file not present, which can obfuscate the output.
+The `--ignore-missing` switch is recommended because it is likely you will download only a single binary file from the release (e.g. the installer for your platform).  The checksum file contains an entry for _every_ binary file in the release, and, without this switch, the checksum tool will report a warning for each file not present, which can obfuscate the output.
 
 Additionally, every release contains the GPGv2 detached signature for each checksum file in an associated file named _\<checksum_file_name\>.asc_.  The `gpg2` tool can be used to verify that the checksum file itself has not been tampered with.
 
