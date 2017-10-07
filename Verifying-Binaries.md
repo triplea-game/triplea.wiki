@@ -73,7 +73,11 @@ pub   rsa2048/BC7A01365B474E6A 2017-10-02 tripleabuilderbot &lt;tripleabuilderbo
  <b>Primary key fingerprint: 475F ABA4 0A16 B41B 27FB  A643 BC7A 0136 5B47 4E6A</b>
 </pre>
 
-The important line is in bold.  The fingerprint should match <code>475F ABA4 0A16 B41B 27FB&nbsp;&nbsp;A643 BC7A 0136 5B47 4E6A</code>.
+The important line is in bold.  The fingerprint should match:
+
+```
+475F ABA4 0A16 B41B 27FB  A643 BC7A 0136 5B47 4E6A
+```
 
 If the fingerprint matches, you may optionally sign the key to validate it:
 
