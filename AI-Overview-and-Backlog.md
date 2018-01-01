@@ -1,4 +1,4 @@
-#Feature Backlog
+# Feature Backlog
 - Improve Performance on Large Maps 
 - Consider Purchasing 0 Movement Units (Static Defenses) 
 - Valuing Objectives 
@@ -20,15 +20,15 @@
 - Add support for 'upgrading units' (consuming an existing units) 
 - Consider interceptions and escorts 
 
-#Overview
+# Overview
 
-##Summary 
+## Summary 
 - Mostly based on trying to optimize TUV gains and minimize TUV loses based on the battle calculator. 
 - It does some strategic consideration in regards to where to move units towards and whether to be defensive if threatened. 
 - It performs pretty well on maps based on revised/V3/V1 rules in that order 
 - Should not crash on any map that is considered stable 
 
-##Combat Move 
+## Combat Move 
 - Check if capital is threatened and if so enable defensive stance (tends to attack less) 
 - Find max number of my units that can attack each territory 
 - Prioritize attack territories based on value 
@@ -42,7 +42,7 @@
 - Determine if I can hold my capital after attacks and if not then slowly remove attack territories 
 - Actually send all combat moves to delegate to update game data 
 
-##Non-Combat Move 
+## Non-Combat Move 
 - Find list of all allied territories that I can move units to and how many I can move to each one 
 - Find units in move territories that can't move (allied, no movement, etc) 
 - Separate out non-combat infra units (mobile factories, AA guns, etc) 
@@ -56,7 +56,7 @@
 - Determine were to move non-combat infra units 
 - Actually send all non-combat moves to delegate to update game data 
 
-##Purchase 
+## Purchase 
 - ***Simulate all phases until place is reached*** 
 - Find all purchase options 
 - Find all territories that units can be placed and how many 
@@ -75,10 +75,10 @@
 - Purchase factory if any 'decent' candidates with any remaining PUs 
 - Actually send purchase map to delegate to update game data and save map of where to place them 
 
-##Place 
+## Place 
 - Place units based on purchase phase result or if no purchase map then try to place in best possible territories 
 
-##Code Organization 
+## Code Organization 
 - games.strategy.triplea.ai.proAI.ProAI - main AI class which extends AbstractAI and overrides many of the methods, orchestrates the 'Hard AI' 
 - games.strategy.triplea.ai.proAI - has core AI phases and data containers 
 - games.strategy.triplea.ai.proAI.logging - has logging utils and UI 
