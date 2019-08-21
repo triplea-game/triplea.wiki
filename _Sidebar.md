@@ -1,10 +1,14 @@
   * [Home](./Home)
   * [AI Overview and Backlog](./AI-Overview-and-Backlog)
-  * [Broken Maps](./Broken-Maps)
-  * [Development Initiatives](./Development-Initiatives)
-  * [Downgrade Maps Information](./Downgrade-Maps-Information)
   * [Feature Requests](./Feature-Requests)
-  * [Lobby Authentication Logic](./Lobby-Authentication-Logic)
-  * [TripleA Anti Patterns & Technical Debt](./TripleA-Anti-Patterns-&-Technical-Debt)
-  * [Upgrade Maps Information](./Upgrade-Maps-Information)
   * [Verifying Binaries](./Verifying-Binaries)
+  * Maps:
+    * [Broken Maps](./Broken-Maps)
+  * Design:
+    * [Upgrade Maps Information](./Upgrade-Maps-Information)
+    * [Downgrade Maps Information](./Downgrade-Maps-Information)
+    * [Lobby Authentication Logic](./Lobby-Authentication-Logic)
+  * Development:
+    * [Development Initiatives](./Development-Initiatives)
+    * [TripleA Anti Patterns & Technical Debt](./TripleA-Anti-Patterns-&-Technical-Debt)
+
