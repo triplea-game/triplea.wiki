@@ -4,9 +4,9 @@
   * [Verifying Binaries](./Verifying-Binaries)
   * Maps:
     * [Broken Maps](./Broken-Maps)
-  * Design:
     * [Upgrade Maps Information](./Upgrade-Maps-Information)
     * [Downgrade Maps Information](./Downgrade-Maps-Information)
+  * Design:
     * [Lobby Authentication Logic](./Lobby-Authentication-Logic)
   * Development:
     * [Development Initiatives](./Development-Initiatives)
