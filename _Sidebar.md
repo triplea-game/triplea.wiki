@@ -1,5 +1,4 @@
   * [Home](./Home)
-  * [AI Overview and Backlog](./AI-Overview-and-Backlog)
   * [Feature Requests](./Feature-Requests)
   * [Verifying Binaries](./Verifying-Binaries)
   * Maps:
@@ -9,6 +8,7 @@
   * Design:
     * [Lobby Authentication Logic](./Lobby-Authentication-Logic)
   * Development:
+    * [AI Overview and Backlog](./AI-Overview-and-Backlog)
     * [Development Initiatives](./Development-Initiatives)
     * [TripleA Anti Patterns & Technical Debt](./TripleA-Anti-Patterns-&-Technical-Debt)
 
