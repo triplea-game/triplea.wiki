@@ -11,4 +11,6 @@
     * [AI Overview and Backlog](./AI-Overview-and-Backlog)
     * [Development Initiatives](./Development-Initiatives)
     * [TripleA Anti Patterns & Technical Debt](./TripleA-Anti-Patterns-&-Technical-Debt)
-
+  * Admin
+    * [Bot Account Personal Access Keys](./Bot-Account-Personal-Access-Keys)
+    * [Release Steps](./Release-Steps)
