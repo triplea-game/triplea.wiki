@@ -11,9 +11,9 @@
     * [Creating Custom Map XML](./Creating-Custom-Map-XML)
     * [How to create custom maps](./How-to-create-custom-maps)
     * [Map and Map Skin Making](Map-and-Map-Skin-Making)
-  * Design:
-    * [Lobby Authentication Logic](./Lobby-Authentication-Logic)
   * Development:
+    * Design:
+      * [Lobby Authentication Logic](./Lobby-Authentication-Logic)
     * Legacy:
       * [Engine Code Overview](./Engine-Code-Overview)
     * IDE-Setup:
@@ -22,7 +22,7 @@
     * Conventions:
       * [Code Conventions](./Code-Conventions)
       * [Team Communication](./Team-Communication)
-      * [Naming Conventions](./Naming Conventions)
+      * [Naming Conventions](./Naming-Conventions)
     * [AI Overview and Backlog](./AI-Overview-and-Backlog)
     * [Development Initiatives](./Development-Initiatives)
     * [TripleA Anti Patterns & Technical Debt](./TripleA-Anti-Patterns-&-Technical-Debt)
