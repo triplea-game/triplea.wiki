@@ -14,9 +14,25 @@
   * Design:
     * [Lobby Authentication Logic](./Lobby-Authentication-Logic)
   * Development:
+    * Legacy:
+      * [Engine Code Overview](./Engine-Code-Overview)
+    * IDE-Setup:
+      * [Eclipse Setup](./Eclipse-Setup)
+      * [IntelliJ Setup](./IntelliJ-Setup)
+    * Conventions:
+      * [Code Conventions](./Code-Conventions)
+      * [Team Communication](./Team-Communication)
+      * [Naming Conventions](./Naming Conventions)
     * [AI Overview and Backlog](./AI-Overview-and-Backlog)
     * [Development Initiatives](./Development-Initiatives)
     * [TripleA Anti Patterns & Technical Debt](./TripleA-Anti-Patterns-&-Technical-Debt)
+    * [Local Build and Testing](./Local-Build-and-Testing)
+    * [Making Database Changes](./Making-Database-Changes)
+    * [How to Upgrade Gradle](./How-to-Upgrade-Gradle)
+    * [Versioning](./Versioning)
+    * [Contribution Guidelines](./Contribution-Guidelines)
+    * [Building Installers](./Building-Installers)
+
   * Admin
     * [Bot Account Personal Access Keys](./Bot-Account-Personal-Access-Keys)
     * [Release Steps](./Release-Steps)
