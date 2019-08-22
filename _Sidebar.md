@@ -1,6 +1,7 @@
   * [Home](./Home)
   * [Feature Requests](./Feature-Requests)
   * [Verifying Binaries](./Verifying-Binaries)
+  * [QA Testing](./QA-Testing)
   * Maps:
     * [Broken Maps](./Broken-Maps)
     * [Upgrade Maps Information](./Upgrade-Maps-Information)
