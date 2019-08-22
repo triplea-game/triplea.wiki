@@ -6,6 +6,7 @@
     * [Broken Maps](./Broken-Maps)
     * [Upgrade Maps Information](./Upgrade-Maps-Information)
     * [Downgrade Maps Information](./Downgrade-Maps-Information)
+    * [Creating Custom Map XML](./Creating-Custom-Map-XML)
   * Design:
     * [Lobby Authentication Logic](./Lobby-Authentication-Logic)
   * Development:
