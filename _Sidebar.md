@@ -7,6 +7,10 @@
     * [Upgrade Maps Information](./Upgrade-Maps-Information)
     * [Downgrade Maps Information](./Downgrade-Maps-Information)
     * [Creating Custom Map XML](./Creating-Custom-Map-XML)
+    * [Map Making](Map-Making)
+    * [Creating Custom Map XML](./Creating-Custom-Map-XML)
+    * [How to create custom maps](./How-to-create-custom-maps)
+    * [Map and Map Skin Making](Map-and-Map-Skin-Making)
   * Design:
     * [Lobby Authentication Logic](./Lobby-Authentication-Logic)
   * Development:
