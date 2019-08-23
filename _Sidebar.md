@@ -14,6 +14,7 @@
   * Development:
     * Design:
       * [Lobby Authentication Logic](./Lobby-Authentication-Logic)
+      * [Proposed: Network Commands](./Network-Commands)
     * Legacy:
       * [Engine Code Overview](./Engine-Code-Overview)
     * IDE-Setup:
