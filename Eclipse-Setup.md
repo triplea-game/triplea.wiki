@@ -47,3 +47,4 @@ Should look like this when configured: <br />
   - [EGit in Eclipse](http://www.eclipse.org/egit/) - with [tutorial
       ](http://www.vogella.com/tutorials/EclipseGit/article.html)
   - Run Configurations are checked in
+  - Run `./gradlew downloadImages` one time to get images downloaded
