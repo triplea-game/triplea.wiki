@@ -17,6 +17,8 @@
 
 ## Formatter
 1. [Install Google Java Format Plugin](https://github.com/google/google-java-format#eclipse)
+  * ***Important*** Use the unofficial 1.7 version available here: https://github.com/google/google-java-format/files/2774507/google-java-format-eclipse-plugin-1.7.0.jar.zip
+  * Download the 1.7 version, unzip it, and move the extracted 'jar' file to the eclipse 'dropins' folder.
 1. *Project > Java Code Style > Formatter*
    1. Import profile, select the Triplea formatter file: [triplea/.ide-eclipse/format/triplea-eclipse-java-google-style.xml
      ](https://github.com/triplea-game/triplea/blob/master/.ide-eclipse/format/triplea-eclipse-java-google-style.xml)
