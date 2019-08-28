@@ -29,10 +29,12 @@
       * [Proposed: Network Commands](./Network-Commands)
     * Legacy:
       * [Engine Code Overview](./Engine-Code-Overview)
-    * Conventions:
+    * Code Conventions:
       * [Code Conventions](./Code-Conventions)
-      * [Team Communication](./Team-Communication)
       * [Naming Conventions](./Naming-Conventions)
+    * Project Process
+      * [Code Reviews](./Code-Reviews)
+      * [Team Communication](./Team-Communication)
     * [AI Overview and Backlog](./AI-Overview-and-Backlog)
     * [Versioning](./Versioning)
     * [Contribution Guidelines](./Contribution-Guidelines)
