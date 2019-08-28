@@ -1,15 +1,15 @@
-Most all changes should go through a code review.
+Most all changes should go through a code review. Code review should focus on value provided and verifying design is reasonably easy to understand and clean within the intended scope of the update.
 
 Code is reviewed in the order it is submitted, older PRs before newer PRs.
 
 Code is approved and merged if the answer is yes to the following questions:
-- Does this update provide value?
-- Is this update somewhat understandable?
+- Is the code somewhat understandable? (ideally very understandable, some code is a real mess and 'somewhat' is about the best we can hope for within reason).
 - Is the needed documentation captured in code or when appropriate the commit comment? 
 - Are all coding conventions followed?
 - Are class, package, database names all well named?
 - If there are existing tests, were they updated to include the new changes?
 - Is the update well tested (either manually, but preferably automated)?
+- Is the update complete, or any left over items well indicated? For example, javadoc comments should reflect all changes.
 
 
 Code is commented on but still approved if:
