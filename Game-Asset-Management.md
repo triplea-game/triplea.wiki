@@ -1,4 +1,4 @@
-Game assets are sound and image files distributed with the game. Game assets are stored in the 'assets' repo: https://github.com/triplea-game/assets/
+Game assets are sound and image files distributed with the game. They are downloaded into the 'game-headed/assets' folder where they are then picked up by the game. Game asset files are stored in the 'assets' repo: https://github.com/triplea-game/assets/
 
 ***Why an assets repo?***
 
