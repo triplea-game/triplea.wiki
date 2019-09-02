@@ -36,8 +36,13 @@ mv players full_player_list
 for i in $(ls ../assets/game_headed_assets/flags/ | sed 's/.png$//' | sed 's/.gif$//' | sed 's/_small$//' | sed 's/_large//' | sort | uniq); do grep -q $i full_player_list || echo "$i not found"; done;
 ```
 
-***Full list of resources***
+***List of all resources***
 
 ```
 while read map; do grep "resource" "$map"; done < <(find . -name "*.xml")  | grep "resource name" | sed 's/^\s*//'  | sort | uniq
+```
+
+***List of all Territory Effects***
+```
+while read map; do grep "territoryEffect" "$map"; done < <(find . -name "*.xml")  | grep "territoryEffect name=" | sed 's/^\s*//' | sed 's/.*name="//' | sed 's/".*$//' | tr 'A-Z' 'a-z' | sort | uniq
 ```
