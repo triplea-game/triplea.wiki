@@ -27,7 +27,7 @@
     * Design:
       * [Lobby Authentication Logic](./Lobby-Authentication-Logic)
       * [Proposed: Network Commands](./Network-Commands)
-      * [Game Asset Management](./Game-Asset-Management
+      * [Game Asset Management](./Game-Asset-Management)
     * Legacy:
       * [Engine Code Overview](./Engine-Code-Overview)
     * Code Conventions:
