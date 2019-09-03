@@ -15,11 +15,9 @@
     * Getting Started and Dev Setup Documentation:
       * [Local Build and Testing](./Local-Build-and-Testing)
       * [Making Database Changes](./Making-Database-Changes)
-      * [How to Upgrade Gradle](./How-to-Upgrade-Gradle)
-      * [Building Installers](./Building-Installers)
-        * IDE-Setup:
-          * [Eclipse Setup](./Eclipse-Setup)
-          * [IntelliJ Setup](./IntelliJ-Setup)
+      * IDE-Setup:
+        * [Eclipse Setup](./Eclipse-Setup)
+        * [IntelliJ Setup](./IntelliJ-Setup)
     * Initiatives and Tech Debt:
       * [Development Initiatives](./Development-Initiatives)
       * [TripleA Anti Patterns & Technical Debt](./TripleA-Anti-Patterns-&-Technical-Debt)
@@ -44,3 +42,5 @@
     * [Bot Account Personal Access Keys](./Bot-Account-Personal-Access-Keys)
     * [Release Steps](./Release-Steps)
     * [Map Maintenance](./Map-Maintenance)
+    * [How to Upgrade Gradle](./How-to-Upgrade-Gradle)
+    * [Building Installers](./Building-Installers)
