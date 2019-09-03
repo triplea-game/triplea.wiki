@@ -33,6 +33,7 @@
     * Code Conventions:
       * [Code Conventions](./Code-Conventions)
       * [Naming Conventions](./Naming-Conventions)
+      * [Shell Script Conventions](./Shell-Script-Conventions)
     * Project Process
       * [Code Reviews](./Code-Reviews)
       * [Team Communication](./Team-Communication)
