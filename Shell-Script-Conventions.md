@@ -12,6 +12,7 @@
 * variables declared in an outermost scope get CAPS
 * use 'readonly' whenever possible for outermost variables
 * use 'local -r' for variables defined in functions (-r is for readonly)
+* local variables are lowerCamelCased
 * Break up long scripts into functions with a main method, eg:
 
 ```
