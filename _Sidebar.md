@@ -33,11 +33,11 @@
       * [Naming Conventions](./Naming-Conventions)
       * [Shell Script Conventions](./Shell-Script-Conventions)
     * Project Process
+      * [Contribution Guidelines](./Contribution-Guidelines)
       * [Code Reviews](./Code-Reviews)
       * [Team Communication](./Team-Communication)
     * [AI Overview and Backlog](./AI-Overview-and-Backlog)
     * [Versioning](./Versioning)
-    * [Contribution Guidelines](./Contribution-Guidelines)
   * Admin
     * [Bot Account Personal Access Keys](./Bot-Account-Personal-Access-Keys)
     * [Release Steps](./Release-Steps)
