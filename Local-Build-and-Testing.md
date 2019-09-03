@@ -35,3 +35,14 @@ To load sample data to a locally running DB, run:
 ```bash
 ./lobby-db/load_sample_data
 ```
+
+## Connecting to a local lobby
+
+- Launch DB
+- Start a lobby instance
+- Start a game-headed instance
+  - Go to settings > testing
+  - Update lobby host address to 'localhost' and save
+  - restart the game-headed instance
+  - click 'play online', connection will be to the local lobby
+
