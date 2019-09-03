@@ -1,3 +1,5 @@
+* use bash, start scripts with `!#/bin/bash`
+* for inner script evaluation, prefer `$()` notation over backtick ``` ` ```
 * Run shellcheck on shell scripts and fix any issues flagged
 * Use subshell when using the `cd` command. When the subshell exits, the original directory is restored, eg:
  ```
