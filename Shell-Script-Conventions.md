@@ -1,5 +1,5 @@
 * use bash, start scripts with `!#/bin/bash`
-* prefer to start scripts with `-eu` to terminate on first failure and terminate on undefined variables
+* prefer to start scripts with `set -eu` to terminate on first failure and terminate on undefined variables
 * for inner script evaluation, prefer `$()` notation over backtick ``` ` ```
 * Run shellcheck on shell scripts and fix any issues flagged
 * Use subshell when using the `cd` command. When the subshell exits, the original directory is restored, eg:
