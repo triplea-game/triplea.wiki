@@ -1,4 +1,4 @@
-Well-played maps may want you to instead create a "mod" instead of updating the original maps. When in doubt, post to the maps and mods forum: https://forums.triplea-game.org/category/5/maps-mods
+Well-played maps may want you to instead create a "mod" instead of updating the original maps. When in doubt, post to the [maps and mods forum](https://forums.triplea-game.org/category/5/maps-mods)
 
 ## How to Request Map XML Updates
 * This can be done using just your web browser:
