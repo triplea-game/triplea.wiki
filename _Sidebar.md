@@ -8,6 +8,7 @@
     * [How to create custom maps](./How-to-create-custom-maps)
     * [Creating Custom Map XML](./Creating-Custom-Map-XML)
     * [Map and Map Skin Making](Map-and-Map-Skin-Making)
+    * [Uploading a Map To TripleA](Uploading-a-Map-To-TripleA)
   * Maps:
     * [Broken Maps](./Broken-Maps)
     * [Upgrade Maps Information](./Upgrade-Maps-Information)
