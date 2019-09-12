@@ -3,7 +3,6 @@
   * [Verifying Binaries](./Verifying-Binaries)
   * [QA Testing](./QA-Testing)
   * Map-Making:
-    * [Map Making](Map-Making)
     * [Updating Existing Maps](Updating-Existing-Maps)
     * [How to create custom maps](./How-to-create-custom-maps)
     * [Creating Custom Map XML](./Creating-Custom-Map-XML)
