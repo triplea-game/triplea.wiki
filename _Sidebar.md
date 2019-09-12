@@ -2,14 +2,15 @@
   * [Feature Requests](./Feature-Requests)
   * [Verifying Binaries](./Verifying-Binaries)
   * [QA Testing](./QA-Testing)
+  * Map-Making:
+    * [Map Making](Map-Making)
+    * [How to create custom maps](./How-to-create-custom-maps)
+    * [Creating Custom Map XML](./Creating-Custom-Map-XML)
+    * [Map and Map Skin Making](Map-and-Map-Skin-Making)
   * Maps:
     * [Broken Maps](./Broken-Maps)
     * [Upgrade Maps Information](./Upgrade-Maps-Information)
     * [Downgrade Maps Information](./Downgrade-Maps-Information)
-    * [Map Making](Map-Making)
-    * [Creating Custom Map XML](./Creating-Custom-Map-XML)
-    * [How to create custom maps](./How-to-create-custom-maps)
-    * [Map and Map Skin Making](Map-and-Map-Skin-Making)
   * Development:
     * Getting Started and Dev Setup Documentation:
       * [Local Build and Testing](./Local-Build-and-Testing)
