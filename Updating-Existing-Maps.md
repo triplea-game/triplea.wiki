@@ -1,6 +1,6 @@
 Well-played maps may want you to instead create a "mod" instead of updating the original maps. When in doubt, post to the [maps and mods forum](https://forums.triplea-game.org/category/5/maps-mods)
 
-## How to Request Map XML Updates
+## Changing Map XMLs
 * This can be done using just your web browser:
   * Find the github map repo of the map you would like to update: https://github.com/triplea-maps
   * Click through the maps/games folder
