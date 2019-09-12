@@ -1,20 +1,6 @@
-
-## How to Request Map XML Updates
-* This can be done using just your web browser:
-  * Find the github map repo of the map you would like to update: https://github.com/triplea-maps
-  * Click through the maps/games folder
-  * Now you can edit the XML file, click the file name, and follow these instructions: http://help.github.com/articles/editing-files-in-your-repository
-* When saving, github will guide you through for creating a fork,  which is a remote copy that you own. From that you can request changes in your 'fork' to be 'merged' back in to the main map repository.
-* This will lead to the creation of a pull request. Map admins and or map owners will review the change and will then either comment on it requesting clarification or updates, or they will merge it.
-
-
-## Adding or replacing files
-* Similar to updating files, the github website will allow you to do this. To do it in bulk you may need to do some git. Github desktop from github is a pretty easy tool, there is also Git for Windows, source tree which are other good git clients.
-
-
 ## New Map Development
 
-* Perhaps teh biggest trick is to get get the folder structure right.
+* Perhaps the biggest trick is to get get the folder structure right.
 
 * You can develop your map directly from the "downloadedFolders" map and the game engine will pick it up. Simply create your map folder there wth a 'map' folder, and then place the various map files underneath. For example, your "downloadedFolders" might look like this:  ![above_the_project](https://cloud.githubusercontent.com/assets/12397753/17640925/f50e1876-60c0-11e6-96d8-483f0a84f389.png)
 
