@@ -1,8 +1,7 @@
 Most all changes should go through a code review. Code review should focus on value provided and verifying design is reasonably easy to understand and clean within the intended scope of the update.
 
-    (1) PR authors are responsible for achieving consensus on updates. It's recommended to post to forums about upcoming changes to help begin that conversation.
-
-    (2) PR reviewers should be explicit when a PR fails to hit the approval bar and try to ensure the last comment is a list of action items the author would need to satisfy for merge. Reviewers should, as best they can, work with PR author to recommend and come to compromise solutions.
+- PR authors are responsible for achieving consensus on updates. It's recommended to post to forums about upcoming changes to help begin that conversation.
+- PR reviewers should be explicit when a PR fails to hit the approval bar and try to ensure the last comment is a list of action items the author would need to satisfy for merge. Reviewers should, as best they can, work with PR author to recommend and come to compromise solutions.
 
 
 Code is reviewed in the order it is submitted, older PRs before newer PRs.
