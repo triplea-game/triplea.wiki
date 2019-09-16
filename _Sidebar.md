@@ -23,7 +23,6 @@
       * [Development Initiatives](./Development-Initiatives)
       * [TripleA Anti Patterns & Technical Debt](./TripleA-Anti-Patterns-&-Technical-Debt)
       * [Locations using Reflection](Locations-using-Reflection)
-      * [Problems on Mac OS](Problems-on-Mac-OS)
       * [UX Improvements](UX-Improvements)
     * Design:
       * [Lobby Authentication Logic](./Lobby-Authentication-Logic)
