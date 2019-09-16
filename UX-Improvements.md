@@ -6,3 +6,4 @@ Button overlap & wrong window appearance order creates potential for misclick wh
 
 - [#4530](https://github.com/triplea-game/triplea/issues/4530)
 Adding a waypoint doesn't lock in the path from the start to the waypoint
+
