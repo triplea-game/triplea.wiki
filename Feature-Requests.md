@@ -18,15 +18,18 @@ Below is a list of feature requests that have been discussed, are agreeable, and
 - Moderate Luck Option: https://forums.triplea-game.org/topic/212/moderate-luck-option
 
 - Non-PU Resource Improvements: https://forums.triplea-game.org/topic/128/resource-system-assessment-and-improvements
-isDestroyer units can affect a limited number of subs: https://forums.triplea-game.org/topic/184/can-set-isdestroyer-to-affect-less-than-all-subs
+
+- isDestroyer units can affect a limited number of subs: https://forums.triplea-game.org/topic/184/can-set-isdestroyer-to-affect-less-than-all-subs
 
 - Unmoved units finder: https://forums.triplea-game.org/topic/162/will-there-ever-be-an-unmoved-units-finder-previous-next-and-sleep-buttons
 
 - Streamline main menu UI: https://forums.triplea-game.org/topic/137/proposal-ui-update-hide-select-map-buttons-until-appropriate-game-type-has-been-selected
 
 - User preference to switch off confirmation message boxes: https://forums.triplea-game.org/topic/188/user-preference-to-switch-off-confirmation-message-boxes
-Units Specific Placed Sounds: https://forums.triplea-game.org/topic/275/units-specific-placed-sounds
-Map Scenario Categories and Metadata: https://forums.triplea-game.org/topic/273/map-scenario-categories-in-download-windows
+
+- Units Specific Placed Sounds: https://forums.triplea-game.org/topic/275/units-specific-placed-sounds
+
+- Map Scenario Categories and Metadata: https://forums.triplea-game.org/topic/273/map-scenario-categories-in-download-windows
 
 - Diplomacy extensions: https://forums.triplea-game.org/topic/312/diplomacy-extensions
 
