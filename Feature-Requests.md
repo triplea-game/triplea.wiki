@@ -29,9 +29,12 @@ Units Specific Placed Sounds: https://forums.triplea-game.org/topic/275/units-sp
 Map Scenario Categories and Metadata: https://forums.triplea-game.org/topic/273/map-scenario-categories-in-download-windows
 
 - Diplomacy extensions: https://forums.triplea-game.org/topic/312/diplomacy-extensions
-Game interface improvements: https://forums.triplea-game.org/topic/338/possible-game-interface-suggestions
-AA UI and casualty selection improvements: https://forums.triplea-game.org/topic/373/aa-first-strike-unit-enhancements
-Enhance the AA xml options: https://forums.triplea-game.org/topic/417/further-expand-enhance-the-aa-xml-options-for-tons-of-upside
+
+- Game interface improvements: https://forums.triplea-game.org/topic/338/possible-game-interface-suggestions
+
+- AA UI and casualty selection improvements: https://forums.triplea-game.org/topic/373/aa-first-strike-unit-enhancements
+
+- Enhance the AA xml options: https://forums.triplea-game.org/topic/417/further-expand-enhance-the-aa-xml-options-for-tons-of-upside
 
 - Unit Help Enhancements: https://forums.triplea-game.org/topic/421/add-unithelp-attribute
 
