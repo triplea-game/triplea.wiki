@@ -88,4 +88,5 @@ Below is a list of feature requests that have been discussed, are agreeable, and
 - Autoboot guests lacking the map: https://forums.triplea-game.org/topic/1393/autoboot-guests-lacking-the-map
 
 - TUV/production by turn graphs: https://forums.triplea-game.org/topic/1440/tuv-by-turn-graph
-Allow Selection of Scramble Casualties: https://forums.triplea-game.org/topic/1449/allow-selection-of-scramble-casualties
+
+- Allow Selection of Scramble Casualties: https://forums.triplea-game.org/topic/1449/allow-selection-of-scramble-casualties
