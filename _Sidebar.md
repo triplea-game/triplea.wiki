@@ -26,8 +26,10 @@
       * [UX Improvements](UX-Improvements)
     * Design:
       * [Lobby Authentication Logic](./Lobby-Authentication-Logic)
-      * [Proposed: Network Commands](./Network-Commands)
       * [Game Asset Management](./Game-Asset-Management)
+      * [Building an Http Endpoint](Building-an-Http-Endpoint)
+      * Proposed:
+        * [Proposed: Network Commands](./Network-Commands)
     * Legacy:
       * [Engine Code Overview](./Engine-Code-Overview)
     * Code Conventions:
