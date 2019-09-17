@@ -36,3 +36,8 @@ This class will contain feign annotated methods and will only be accessed by `Tr
 
 10. Add an integration test for the controller class
 - Integration test should extent 'BasicEndpointTest if auth tokens are not used, or should extent 'ProtectedEndpointTest' if API tokens are used
+
+
+### Best Practices
+
+- Do thorough argument validation on the controller methods. Assert args are not null and look as valid as possible. (note, null args are not always properly flagged and errors at the controller level can cause the server to hang)
