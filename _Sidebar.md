@@ -28,6 +28,7 @@
       * [Lobby Authentication Logic](./Lobby-Authentication-Logic)
       * [Game Asset Management](./Game-Asset-Management)
       * [Building an Http Endpoint](Building-an-Http-Endpoint)
+      * [Http Server](Http-Server)
       * Proposed:
         * [Proposed: Network Commands](./Network-Commands)
     * Legacy:
