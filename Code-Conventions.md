@@ -46,3 +46,15 @@ Note:
 Define variables as close to their usage as possible.
 
 ## Favor Immutability
+
+## TODO comments: attach a tracking 'token' [#5249](https://github.com/triplea-game/triplea/issues/5249)
+
+Attach a 'tracking token', or a 'grep token' to TODO comments so that they can all be found as part of larger piece of work. Favor TODO statements that are a clear in terms of what needs to be done.
+
+EG:
+```
+TODO: Project#12 ... this relates to a github project
+TODO: Issue#5312 ... this relates to an initiative discussed in github issues 
+TODO: Topic#1183 ... this relates to a forum discussion 
+```
+
