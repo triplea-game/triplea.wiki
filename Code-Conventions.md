@@ -5,6 +5,8 @@
 ### `null` handling
 - Avoid returning `null` values. Prefer `Optional`.
 - Avoid passing `null` values as parameters to public APIs. Prefer overloads to handle unspecified parameter values.
+- If `null` is unavoidable, annotate nullable values with `@Nullable`
+
 
 ### Deprecate Correctly
 To deprecate add both a `@Deprecated` annotation  _and_ a `@deprecated` documentation 
