@@ -5,6 +5,6 @@
 
 ## Map XML:
 - **Player**: (AKA Game core PlayerId) a playable side, a faction
-- **Game**: refers to a specific XML within a map
-- **Map**: downloadable collection files, images, polygons text, properties, and game XMLs
+- **Game**: (AKA Game XML) refers to a specific XML within a map
+- **Map**: collection of files, eg: images, polygons text, properties, and at least one game XML
 
