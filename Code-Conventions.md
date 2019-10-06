@@ -1,6 +1,6 @@
 # Java Conventions
 - Follow: [Google java style](http://google.github.io/styleguide/javaguide.html)
-- Install and use IDE checkstyle and formatting, see: [IDE setup notes](/docs/dev/setup/ide/)
+- Install and use IDE checkstyle and formatting, see the IDE setup notes in wiki.
 
 ### `null` handling
 - Avoid returning `null` values. Prefer `Optional`.
