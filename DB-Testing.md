@@ -1,4 +1,26 @@
-## DB Rider
+# Local Manual Testing
+
+DB is set up on a local docker. See: https://github.com/triplea-game/triplea/tree/master/lobby-db/README.md
+
+To launch (one-time):
+```
+cd lobby-db
+./build_docker
+```
+Then launch docker, run flyway and load sample data with:
+```
+./launch_db
+```
+
+Once that is done, docker will be started, will have schema installed and some sample data loaded. Notably a user with name 'test' and password 'test' will have been created.
+
+To connect to DB on docker, run:
+```
+./connect_to_db
+```
+
+
+# DB Rider for Unit Testing
 
 We use a framework called [DB Rider](https://github.com/database-rider/database-rider). 
 It sits on top of [DBUnit](http://dbunit.sourceforge.net/).
