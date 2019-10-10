@@ -42,14 +42,6 @@ A typical test could be to set up an initial dataset, run an insert, then use th
 
 ## Notes
 
-### False Positive Warning
-
-Ignore warnings that look like this:
-
->    [main] WARN com.github.database.rider.core.dataset.DataSetExecutorImpl - Could not clear table access_log, message:Cannot commit when autoCommit is enabled., cause: null
-
-The table *is* actually being cleaned, these are false-positives.
-
 ### Importance of Clean Before
 
 Avoids foreign key integrity violations failures when inserting initial data.
