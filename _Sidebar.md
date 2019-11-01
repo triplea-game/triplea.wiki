@@ -14,6 +14,7 @@
     * [Upgrade Maps Information](Upgrade-Maps-Information)
     * [Downgrade Maps Information](Downgrade-Maps-Information)
   * Development:
+    * [Areas of Need](Areas-of-Need)
     * Getting Started and Dev Setup Documentation:
       * [Local Build and Testing](Local-Build-and-Testing)
       * [Making Database Changes](Making-Database-Changes)
