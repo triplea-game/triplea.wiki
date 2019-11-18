@@ -2,14 +2,14 @@
 - Follow: [Google java style](http://google.github.io/styleguide/javaguide.html)
 - Install and use IDE checkstyle and formatting, see the IDE setup notes in wiki.
 
-### `null` handling
+## `null` handling
 - Avoid returning `null` values. Prefer `Optional`.
 - Avoid passing `null` values as parameters to public APIs. Prefer method overloads so the parameter does not need to be specified at all
 - Avoid `Optional` parameters, prefer method overloads that omit parameters
 - If `null` is unavoidable, annotate nullable values with `@Nullable`
 
 
-### Deprecate Correctly
+## Deprecate Correctly
 To deprecate add both a `@Deprecated` annotation  _and_ a `@deprecated` documentation 
 in the javadocs. Include a comment on what can be done to avoid the deprecated call.
 
@@ -47,6 +47,10 @@ Note:
 
 ## Variables
 Define variables as close to their usage as possible.
+
+
+## Favor constructor injection, avoid setters
+
 
 ## Avoid Mutability
 
@@ -91,7 +95,7 @@ import someClass.innerClass;
 innerClass.methodCall();
 ```
 
-### Refer to objects by their interfaces
+## Refer to objects by their interfaces
 
 Effective Java Item 52: http://thefinestartist.com/effective-java/52
 
@@ -102,4 +106,97 @@ ArrayList<String> strings = new ArrayList<>();
 Favor:
 ```
 Collection<String> strings = new ArrayList<>();
+```
+
+## Avoid boolean parameters on public methods
+Prefer APIs that do not accept a boolean parameter, use factory methods, enums, or break up such an API to have the 'true'/'false' variants.
+
+Instead of:
+```
+public int doComputation(boolean isAttack);
+```
+
+Prefer:
+```
+
+```
+Or Prefer:
+```
+public int doComputation(CombatMode.ATTACK);
+public int doComputation(CombatMode.RETREAT);
+```
+
+Instead of:
+```
+boolean validating = true;
+new MyObject(true);
+```
+
+Prefer:
+```
+MyObject.newValidating();
+MyObject.newNonValidating();
+```
+
+##  Use most restrictive scope possible
+
+Use the most restrictive modifier available that still allows the code to compile, ie (in this order):
+
+  - private
+  - package-default
+  - protected
+  - public
+
+## Mark values and methods as static where possible
+
+This helps mostly for reading comprehension and to highlight static dependency anti-pattern, eg:
+
+Instead of:
+```
+private void thisDoesNotUseClassState(NoCompilerGuarantee arg) { }
+```
+Prefer:
+```
+private static void thisDoesNotUseClassState(GuaranteedByTheCompiler arg) {}
+```
+
+##  Avoid 'static coupling'
+
+The idea is to avoid using static dependencies. A common way to avoid static dependencies is to use interfaces.
+Instead of:
+```
+public constructor() {
+  myVar = StaticCall.compute();
+}
+```
+Prefer:
+```
+public constructor(Supplier<Integer> compute) {
+  myVar = compute.get();
+}
+```
+
+
+### M) Avoid boolean property values
+
+Instead of:
+```
+visible: true
+visible: false
+```
+
+Favor:
+```
+visibility: visible
+visibility: hidden
+```
+
+Instead of:
+```
+isAttack: false
+```
+
+Favor:
+```
+combat: attack
 ```
