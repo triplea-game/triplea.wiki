@@ -90,3 +90,16 @@ import someClass.innerClass;
 
 innerClass.methodCall();
 ```
+
+### Refer to objects by their interfaces
+
+Effective Java Item 52: http://thefinestartist.com/effective-java/52
+
+Instead of:
+```
+ArrayList<String> strings = new ArrayList<>();
+```
+Favor:
+```
+Collection<String> strings = new ArrayList<>();
+```
