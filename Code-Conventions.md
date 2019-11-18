@@ -48,7 +48,23 @@ Note:
 ## Variables
 Define variables as close to their usage as possible.
 
-## Favor Immutability
+## Avoid Mutability
+
+Try to make all variables final and immutable.
+
+Instead of:
+```
+int value = 2;
+if(condition) {
+  value = 3;
+}
+```
+
+Prefer:
+```
+final int value = condition ? 3 : 2;
+```
+
 
 ## TODO comments: attach a tracking 'token' [#5249](https://github.com/triplea-game/triplea/issues/5249)
 
@@ -61,3 +77,16 @@ TODO: Issue#5312 ... this relates to an initiative discussed in github issues
 TODO: Topic#1183 ... this relates to a forum discussion 
 ```
 
+## Import inner classes
+
+Instead of:
+```
+someClass.innerClass.methodCall();
+```
+Favor:
+
+```
+import someClass.innerClass;
+
+innerClass.methodCall();
+```
