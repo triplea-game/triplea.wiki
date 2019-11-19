@@ -200,3 +200,15 @@ Favor:
 ```
 combat: attack
 ```
+
+### Favor `List.of`
+
+Prefer to use `List.of` over:
+```
+Collections.singletonList
+Collections.emptyList
+Collections.unmodifiableList
+Arrays.asList
+```
+
+Same with `Map.of` and `Set.of`
