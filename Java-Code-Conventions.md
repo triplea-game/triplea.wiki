@@ -49,7 +49,7 @@ Note:
 Define variables as close to their usage as possible.
 
 
-## Favor constructor injection, avoid setters
+## Favor constructor injection, avoid setters [#5489](https://github.com/triplea-game/triplea/issues/5489)
 
 
 ## Avoid Mutability
@@ -68,6 +68,26 @@ Prefer:
 ```
 final int value = condition ? 3 : 2;
 ```
+
+## Do not mutate parameters, avoid "out" and avoid "in/out" parameters [#5489](https://github.com/triplea-game/triplea/issues/5489)
+
+Instead of:
+```
+void processCollection(Collection<String> input) {
+  input.add("new value");
+}
+```
+
+Favor:
+```
+Collection<String> processCollection(Collection<String> input) {
+  Collection<String> copy = new ArrayList<>(input);
+  copy.add("new value");
+  return copy;
+}
+
+```
+
 
 
 ## TODO comments: attach a tracking 'token' [#5249](https://github.com/triplea-game/triplea/issues/5249)
@@ -95,7 +115,7 @@ import someClass.innerClass;
 innerClass.methodCall();
 ```
 
-## Refer to objects by their interfaces
+## Refer to objects by their interfaces [#5489](https://github.com/triplea-game/triplea/issues/5489)
 
 Effective Java Item 52: http://thefinestartist.com/effective-java/52
 
@@ -108,7 +128,8 @@ Favor:
 Collection<String> strings = new ArrayList<>();
 ```
 
-## Avoid boolean parameters on public methods
+## Avoid boolean parameters on public methods [#5489](https://github.com/triplea-game/triplea/issues/5489)
+
 Prefer APIs that do not accept a boolean parameter, use factory methods, enums, or break up such an API to have the 'true'/'false' variants.
 
 Instead of:
@@ -138,7 +159,7 @@ MyObject.newValidating();
 MyObject.newNonValidating();
 ```
 
-##  Use most restrictive scope possible
+##  Use most restrictive scope possible [#5489](https://github.com/triplea-game/triplea/issues/5489)
 
 Use the most restrictive modifier available that still allows the code to compile, ie (in this order):
 
@@ -147,7 +168,7 @@ Use the most restrictive modifier available that still allows the code to compil
   - protected
   - public
 
-## Mark values and methods as static where possible
+## Mark values and methods as static where possible [#5489](https://github.com/triplea-game/triplea/issues/5489)
 
 This helps mostly for reading comprehension and to highlight static dependency anti-pattern, eg:
 
@@ -160,7 +181,7 @@ Prefer:
 private static void thisDoesNotUseClassState(GuaranteedByTheCompiler arg) {}
 ```
 
-##  Avoid 'static coupling'
+##  Avoid 'static coupling' [#5489](https://github.com/triplea-game/triplea/issues/5489)
 
 The idea is to avoid using static dependencies. A common way to avoid static dependencies is to use interfaces.
 Instead of:
@@ -177,7 +198,7 @@ public constructor(Supplier<Integer> compute) {
 ```
 
 
-### Avoid boolean property values
+### Avoid boolean property values [#5489](https://github.com/triplea-game/triplea/issues/5489)
 
 Instead of:
 ```
@@ -201,7 +222,7 @@ Favor:
 combat: attack
 ```
 
-### Favor `List.of`
+### Favor `List.of` [#5524](https://github.com/triplea-game/triplea/issues/5524)
 
 Prefer to use `List.of` over:
 ```
