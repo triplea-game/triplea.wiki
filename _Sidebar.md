@@ -37,7 +37,8 @@
     * Legacy:
       * [Engine Code Overview](Engine-Code-Overview)
     * Code Conventions:
-      * [Code Conventions](Code-Conventions)
+      * [Java Code Conventions](Code-Conventions)
+      * [Java Test Code Conventions](Java-Test-Code-Conventions)
       * [Naming Conventions](Naming-Conventions)
       * [Shell Script Conventions](Shell-Script-Conventions)
     * Project Process
