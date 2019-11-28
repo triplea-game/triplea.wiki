@@ -15,3 +15,16 @@ Use:
 ```
 assertThat(mfb.getAttackingUnits(), hasSize(6);
 ```
+
+
+
+## Testing, favor using helper functions  for "given, when, then" like structures to tests [#5489](https://github.com/triplea-game/triplea/issues/5489)
+
+IE: we want to try and have tests that are as much as possible like:
+```
+void test() {
+  givenConditionsReturningValue("value");
+  String result = someObject.doSomething();
+  assertThat(result, is("value"));
+}
+```
