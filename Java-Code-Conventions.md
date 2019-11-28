@@ -43,6 +43,8 @@ public void secondPublicMethod() { }
 
 Note:
  - goal is to keep vertical distance between first usage and declaration reasonably short / minimized. 
+ - to the extent possible, allow a reader to read code in a single vertical pass from top to bottom
+   without having to jump around to find method definitions.
  - checkstyle will require method overloads to be declared next to each other
 
 ## Variables
