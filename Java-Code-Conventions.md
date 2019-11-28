@@ -177,7 +177,7 @@ public constructor(Supplier<Integer> compute) {
 ```
 
 
-### M) Avoid boolean property values
+### Avoid boolean property values
 
 Instead of:
 ```
