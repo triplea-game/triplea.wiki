@@ -1,5 +1,12 @@
 This page is a list of items that are needed from a code/development perspective. Any efforts towards these is really appreciated and encouraged. To help coordinate efforts, feel free to open an issue to explain the projected contribution/effort and to discuss the intended project. If efforts are sustained, we can create a github project to be an umbrella for the intended efforts.
 
+* **Better/More Tests**
+ - improve test coverage
+ - additions to smoke test
+   - launch a game with AI players, run through a number of rounds and verify no errors
+   - download a map, verify it is installed
+   - load a save game from the latest version, verify still compatible
+   - verify a client of the last version can connect to a latest host, and vice versa 
 * **Incorporation of Debian modifications into the main codebase**
 The Debian distribution of TripleA has some key modifications that are made before the TripleA release version can be bundled with Debian. We want for these modifications to instead to be incorporated to the extent possible into the main TripleA codebase to allow the Debian distribution to be a simple copy of the main TripleA code without any modifications.
 * **Improved test coverage throughout the code base**
