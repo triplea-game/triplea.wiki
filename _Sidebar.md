@@ -45,7 +45,7 @@
       * [Contribution Guidelines](Contribution-Guidelines)
       * [Code Reviews](Code-Reviews)
       * [Team Communication](Team-Communication)
-      * [Issue and Idea Tracking](Issue-And-Idea-Tracking)
+      * [Bug Report And Feature Request Tracking](Bug-Report-And-Feature-Request-Tracking)
     * [AI Overview and Backlog](AI-Overview-and-Backlog)
     * [Versioning](Versioning)
     * [Database Tuning](DB-Tuning)
