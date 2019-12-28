@@ -8,6 +8,9 @@ Bug tracking and discussion software provided by Github: https://github.com/trip
 
 A NodeBB forum hosted by the TripleA project: https://forums.triplea-game.org/
 
+### Wiki
+
+Wiki provided by Github: https://github.com/triplea-game/triplea/wiki
 
 # Issue and Idea Types, Where they are Tracked
 
@@ -23,8 +26,15 @@ Forums
 
 Github Issues
 
+## Project Documentation
 
+Wiki
 
+## System and Coding Design Docs
+
+Wiki
 # Discussion deciding this topic
 
 https://github.com/triplea-game/triplea/issues/5221 - "Feature Request Tracking - Move to wiki?"
+https://github.com/triplea-game/triplea/issues/5033 - "Move Documentation to Wiki? Use wiki for design docs?"
+https://github.com/triplea-game/triplea/issues/4686 - "Directing issues to forums / Feature Requests / Help & Questions"
