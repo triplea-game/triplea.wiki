@@ -1,5 +1,7 @@
-## Favor hamcrest assertThat for new tests  [#5526](https://github.com/triplea-game/triplea/issues/5526)
+## Favor adding `@DisplayName` to each test case [#5525](https://github.com/triplea-game/triplea/issues/5525)
 
+
+## Favor hamcrest assertThat for new tests  [#5526](https://github.com/triplea-game/triplea/issues/5526)
 
 Use hamcrest matchers and `assertThat` syntax. 
 - Keep existing tests consistent
