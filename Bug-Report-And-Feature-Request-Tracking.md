@@ -38,3 +38,5 @@ Wiki
 https://github.com/triplea-game/triplea/issues/5221 - "Feature Request Tracking - Move to wiki?"
 https://github.com/triplea-game/triplea/issues/5033 - "Move Documentation to Wiki? Use wiki for design docs?"
 https://github.com/triplea-game/triplea/issues/4686 - "Directing issues to forums / Feature Requests / Help & Questions"
+https://github.com/triplea-game/triplea/issues/4249 - "Feature Requests Wiki Update"
+https://github.com/triplea-game/triplea/issues/3170 - "Github + Forum Discussions"
