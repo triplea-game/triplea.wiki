@@ -3,6 +3,7 @@
   * [Verifying Binaries](Verifying-Binaries)
   * [QA Testing](QA-Testing)
   * [Glossary](Glossary)
+  * [Continuous Integration and Deployment](CI-CD)
   * Map-Making:
     * [Updating Existing Maps](Updating-Existing-Maps)
     * [How to create custom maps](How-to-create-custom-maps)
@@ -50,7 +51,6 @@
     * [Versioning](Versioning)
     * [Database Tuning](DB-Tuning)
   * Admin
-    * [Bot Account Personal Access Keys](Bot-Account-Personal-Access-Keys)
     * [Release Steps](Release-Steps)
     * [Map Maintenance](Map-Maintenance)
     * [How to Upgrade Gradle](How-to-Upgrade-Gradle)
