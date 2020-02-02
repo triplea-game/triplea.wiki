@@ -3,7 +3,6 @@
   * [Verifying Binaries](Verifying-Binaries)
   * [QA Testing](QA-Testing)
   * [Glossary](Glossary)
-  * [Continuous Integration and Deployment](CI-CD)
   * Map-Making:
     * [Updating Existing Maps](Updating-Existing-Maps)
     * [How to create custom maps](How-to-create-custom-maps)
