@@ -55,6 +55,7 @@
     * [Database Tuning](DB-Tuning)
   * Admin
     * [Release Steps](Release-Steps)
+    * [Cleaning Up Tags and Releases](Cleaning-Up-Tags-And-Releasees)
     * [Map Maintenance](Map-Maintenance)
     * [How to Upgrade Gradle](How-to-Upgrade-Gradle)
     * [Building Installers](Building-Installers)
