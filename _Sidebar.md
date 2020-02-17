@@ -26,6 +26,7 @@
       * IDE-Setup:
         * [Eclipse Setup](Eclipse-Setup)
         * [IntelliJ Setup](IntelliJ-Setup)
+    * [Error Handling and Logging](error-handling-and-logging)
     * Initiatives and Tech Debt:
       * [Development Initiatives](Development-Initiatives)
       * [TripleA Anti Patterns & Technical Debt](TripleA-Anti-Patterns-&-Technical-Debt)
