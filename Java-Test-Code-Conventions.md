@@ -34,9 +34,9 @@ void test() {
 ## Use 'assertThat' string parameter to describe why we assert a condition 
 [#5527](https://github.com/triplea-game/triplea/issues/5527)
 
+Unless completely and absolutely trivial, favor the majority of the time to use the string parameter of 'assertThat' methods to describe why we expect an asserted condition to be true.
 
-Instead of:
-
+Example, instead of:
 ```
 assertThat(collection, hasSize(2));
 ```
