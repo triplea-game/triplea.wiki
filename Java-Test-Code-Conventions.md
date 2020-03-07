@@ -30,3 +30,18 @@ void test() {
   assertThat(result, is("value"));
 }
 ```
+
+## Use 'assertThat' string parameter to describe why we assert a condition 
+[#5527](https://github.com/triplea-game/triplea/issues/5527)
+
+
+Instead of:
+
+```
+assertThat(collection, hasSize(2));
+```
+
+Prefer:
+```
+assertThat("3 units added, one unit filtered, we expect to have 2", collection, hasSize(2));
+```
