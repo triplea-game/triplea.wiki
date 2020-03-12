@@ -32,6 +32,7 @@
       * [TripleA Anti Patterns & Technical Debt](TripleA-Anti-Patterns-&-Technical-Debt)
       * [Locations using Reflection](Locations-using-Reflection)
       * [UX Improvements](UX-Improvements)
+      * [Performance Improvements](Performance Improvements)
     * Design:
       * [Lobby Authentication Logic](Lobby-Authentication-Logic)
       * [Game Asset Management](Game-Asset-Management)
