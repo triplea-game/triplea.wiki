@@ -15,6 +15,6 @@ At this point, in the CPU samples view, you should be able to see different thre
 
 ![VisualVM screenshot](https://user-images.githubusercontent.com/17648/80159252-7dc7f100-8598-11ea-95d7-aa5498887995.png)
 
-When you making changes to the engine, you can test them again using the above steps, with the same save game file as before.
+When you make changes to the engine, you can test them again using the above steps, with the same save game file as before.
 
 Some functions will appear multiple times in different call stacks. To see the overall resource use of a function, you can right click on it and click "Find in Hot Spots". The function will be highlighted in the bottom panel and you can see its total CPU time, across all call sites and threads. Be aware that a function that's called during battle simulation may have its total CPU time be significantly longer than its contribution to overall runtime, because battle simulation gets called in parallel by multiple threads.
