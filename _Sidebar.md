@@ -1,5 +1,4 @@
   * [Home](./Home)
-  * [Feature Requests](Feature-Requests)
   * [Verifying Binaries](Verifying-Binaries)
   * [QA Testing](QA-Testing)
   * [Glossary](Glossary)
