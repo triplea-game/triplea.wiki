@@ -1,4 +1,5 @@
-Well-played maps may want you to instead create a "mod" instead of updating the original maps. When in doubt, post to the [maps and mods forum](https://forums.triplea-game.org/category/5/maps-mods)
+Popular maps will want a "mod" to be created instead of updating the original map.
+When in doubt, look for a map thread post [maps and mods forum](https://forums.triplea-game.org/category/5/maps-mods)
 
 ## Changing Map XMLs
 * This can be done using just your web browser:
