@@ -12,7 +12,6 @@
   * Maps:
     * [Broken Maps](Broken-Maps)
     * [Upgrade Maps Information](Upgrade-Maps-Information)
-    * [Downgrade Maps Information](Downgrade-Maps-Information)
   * Operations:
     * [Server Ops](Server-Ops)
     * Ansible:
