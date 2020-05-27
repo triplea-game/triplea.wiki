@@ -2,27 +2,67 @@
 - Follow: [Google java style](http://google.github.io/styleguide/javaguide.html)
 - Install and use IDE checkstyle and formatting, see the IDE setup notes in wiki.
 
+
 ## `null` handling
-- Avoid returning `null` values. Prefer `Optional`.
-- Avoid passing `null` values as parameters to public APIs. Prefer method overloads so the parameter does not need to be specified at all
+
+### Prefer Optional Return Values
+
+Avoid returning `null` values. Prefer returning `Optional`
+
+
+**Good**
+```
+Optional<Value> method() {
+```
+
+**Avoid**
+```
+Value method() {
+```
+
+### As boolean parameters - Prefer Multiple Method Signatures  
+
+Avoid passing `null` values as parameters to public APIs. Prefer method overloads so the parameter does not need to be specified at all
+
+**Good**
+```
+void goodMethod() { }
+void badMethod() { }
+```
+
+**Avoid**
+```
+void method(boolean isGood) { }
+```
+
+### Avoid optional parameters
 - Avoid `Optional` parameters, prefer method overloads that omit parameters
+
+**Good**
+```
+void goodMethod() { }
+void goodMethod(int value) { }
+```
+
+**Avoid**
+```
+void method(Optional<Integer> value) { }
+```
+
+### Annotate methods returning null with `@Nullable`
+
 - If `null` is unavoidable, annotate nullable values with `@Nullable`
 
-
-## Deprecate Correctly
-To deprecate add both a `@Deprecated` annotation  _and_ a `@deprecated` documentation 
-in the javadocs. Include a comment on what can be done to avoid the deprecated call.
-
-Example:
+**Good**
 ```
-/**
- * @Deprecated Use 'fooBar()' instead
- */
- @deprecated
- public void foo(int param) {
- :
- :
+@Nullable Value method() { }
 ```
+
+**Avoid**
+```
+Value method() { }
+```
+
 
 ## Depth first method ordering
 For full details, please see *Chapter 5 'Formatting'* in [Clean Code](http://ricardogeek.com/docs/clean_code.html)
