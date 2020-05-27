@@ -44,9 +44,9 @@
       * [Engine Code Overview](Engine-Code-Overview)
     * Code Conventions:
       * [Java Code Conventions](Java-Code-Conventions)
-        * [null handling](null_handling)
-        * [deprecations](deprecations)
-        * [depth first method ordering](depth-first-method-ordering)
+        * [Null Handling](Null_Handling)
+        * [Deprecations](Deprecations)
+        * [depth first method ordering](Depth-First-Method-Ordering)
         * [avoid mutability](avoid-mutability)
         * [import inner classes](import-inner-classes)
         * [refer to objects by interface](refer-to-objects-by-interface)
