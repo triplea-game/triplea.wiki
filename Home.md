@@ -5,3 +5,6 @@ Welcome to the triplea wiki, home for TripleA project documentation. See the sid
 - [Travis CI](https://travis-ci.org/triplea-game/triplea)
 - [CodeCov](https://codecov.io/gh/triplea-game)
 - [LGTM](https://lgtm.com/projects/g/triplea-game/triplea/)
+
+
+Use this tool to generate table of contents for these wiki page: https://magnetikonline.github.io/markdown-toc-generate/
