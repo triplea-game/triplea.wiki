@@ -2,10 +2,7 @@
 
 - Add a [linode server](https://linode.com)
 - Create a [DNS entry](https://namecheap.com)
-  - account > dashboard > "manage" button > "advanced DNS" > "create 'A' record"
-  - once created, it takes some minutes for the record to become active
-- Update [inventory file](/infrastructure/ansible/inventory/production) to include
-  the new server
+- Update inventory fileto include the new server
 - Commit & submit for PR
 
 One day, Travis will do a production deployment automatically
@@ -44,17 +41,25 @@ Choose a distribution (typically latest ubuntu):
 ![choose-distribution](https://user-images.githubusercontent.com/12397753/77502467-32df8000-6e18-11ea-984f-05c1561cdd4b.png)
 
 Select a region, spread these out with highest concentration in US and EU.
-![select-region](https://user-images.githubusercontent.com/12397753/77502468-33781680-6e18-11ea-901e-904e9a2367e2.png)
-
 Set a linode label & root password, follow naming pattern where number
 jumps and we match the name to the region:
 
-![select-label-and-password](https://user-images.githubusercontent.com/12397753/77502470-3410ad00-6e18-11ea-85b8-7bbb7e5edd67.png)
+![select-region](https://user-images.githubusercontent.com/12397753/77502468-33781680-6e18-11ea-901e-904e9a2367e2.png)
 
 Last, select the common SSH key (if none is displayed, ask your fellow admins
 and add it by clicking the 'add key' button).
-![add-ssh-key](https://user-images.githubusercontent.com/12397753/77502471-3410ad00-6e18-11ea-9975-2aece671308f.png)
 
+![select-label-and-password](https://user-images.githubusercontent.com/12397753/77502470-3410ad00-6e18-11ea-85b8-7bbb7e5edd67.png)
+
+
+# Adding DNS Entries
+
+Create a DNS entries on [namecheap.com](https://namecheap.com)
+
+- account > dashboard > "manage" button > "advanced DNS" > "create 'A' record"
+- once created, it takes some minutes for the record to become active
+
+![add-dns-entry](https://user-images.githubusercontent.com/12397753/77502471-3410ad00-6e18-11ea-9975-2aece671308f.png)
 
 
 # Https Certificate Installation
