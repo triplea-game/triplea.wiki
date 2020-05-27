@@ -54,18 +54,22 @@ and add it by clicking the 'add key' button).
 
 # Adding DNS Entries
 
-Create a DNS entries on [namecheap.com](https://namecheap.com)
+Create a DNS entries on [namecheap.com > account > dashboard > "manage" button > "advanced DNS"](https://ap.www.namecheap.com/Domains/DomainControlPanel/triplea-game.org/advancedns)
 
-- account > dashboard > "manage" button > "advanced DNS" > "create 'A' record"
-- once created, it takes some minutes for the record to become active
+All servers will have both an 'A' (IPv4 address) and 'AAAA' (IPv6 address) record. You can get both IPv4 and IPv6 addresses from the linode dashboard.
 
-![add-dns-entry](https://user-images.githubusercontent.com/12397753/77502471-3410ad00-6e18-11ea-9975-2aece671308f.png)
+## Create an 'A' Record
 
-
-# Https Certificate Installation
+![A Record](https://user-images.githubusercontent.com/12397753/82977167-e9392000-9f95-11ea-823f-ac599b222ebf.png)
 
 
-For each domain running SSH, a CAA DNS record needs to be created (one time):
+## Create an 'AAAA' Record
+![AAAA Record](https://user-images.githubusercontent.com/12397753/82977170-e9d1b680-9f95-11ea-8186-70e891ac7b5a.png)
+
+
+## Create CAA Record
+
+This is needed for lobby server or any server that will be serving https traffic.
 
 ![Screenshot from 2019-11-19 13-06-13](https://user-images.githubusercontent.com/12397753/69196411-48980e00-0ae3-11ea-9130-61e1fd5368b3.png)
 
