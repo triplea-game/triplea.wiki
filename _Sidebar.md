@@ -16,6 +16,7 @@
     * [Server Setup](Server-Setup)
     * Ansible:
       * [Ansible Documentation](Ansible-Documentation)
+      * [Secrets Management](Secrets-Management)
   * Development:
     * [Areas of Need](Areas-of-Need)
     * Getting Started and Dev Setup Documentation:
