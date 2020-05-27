@@ -1,3 +1,12 @@
+- [Ansible Overview](#ansible-overview)
+  - [Variables](#variables)
+    - [Role Defaults](#role-defaults)
+    - [Group vars (all.yml - shared variables)](#group-vars-allyml---shared-variables)
+    - [Group vars (environment/hostgroup specific)](#group-vars-environmenthostgroup-specific)
+    - [Notes on variables](#notes-on-variables)
+  - [Ansible Public Key](#ansible-public-key)
+- [Https Certificate Installation](#https-certificate-installation)
+
 # Ansible Overview
 
 Deployment is done with [ansible](https://www.ansible.com/)
