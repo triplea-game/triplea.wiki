@@ -13,6 +13,7 @@
     * [Upgrade Maps Information](Upgrade-Maps-Information)
   * Operations:
     * [Server Ops](Server-Ops)
+    * [Server Setup](Server-Setup)
     * Ansible:
       * [Ansible Documentation](Ansible-Documentation)
   * Development:
