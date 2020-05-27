@@ -5,7 +5,6 @@
   * [Game Rule Sets](Game-Rule-Sets)
   * Map-Making:
     * [Updating Existing Maps](Updating-Existing-Maps)
-    * [How to create custom maps](How-to-create-custom-maps)
     * [Creating Custom Map XML](Creating-Custom-Map-XML)
     * [Map and Map Skin Making](Map-and-Map-Skin-Making)
     * [Uploading a Map To TripleA](Uploading-a-Map-To-TripleA)
