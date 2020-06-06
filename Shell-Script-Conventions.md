@@ -34,3 +34,11 @@ function2() {
 
 main
 ```
+
+* Asssign function parameters to variables in the first lines of a function. EG:
+```
+function foo() {
+   local -r firstVariable="$1"   
+   echo "Now reference first parameter by name: $firstVariable"
+}
+```
