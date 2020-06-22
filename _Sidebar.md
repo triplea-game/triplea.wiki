@@ -3,6 +3,8 @@
   * [QA Testing](QA-Testing)
   * [Glossary](Glossary)
   * [Game Rule Sets](Game-Rule-Sets)
+  * Bug Tracking:
+    * [Reporting a Problem](Reporting-A-Problem)
   * Map-Making:
     * [Updating Existing Maps](Updating-Existing-Maps)
     * [Creating Custom Map XML](Creating-Custom-Map-XML)
