@@ -12,7 +12,8 @@ This page describes the process flow for working on issues (AKA bug reports)
     - attempts to build a unit test to confirm bug and fix
     - opens PR
     - comments on issue that PR to fix issue is open
-    - closes issue  
+    - if completely confident in fix, closes issue before merge
+    - if not confident, confirms fix after merge, then repeats this process if not fixed or closes the issue if fixed.  
 
   **Less Happy path:**
     - developer documents any findings/discoveries
