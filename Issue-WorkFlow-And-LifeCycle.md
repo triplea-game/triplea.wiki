@@ -5,7 +5,7 @@ This page describes the process flow for working on issues (AKA bug reports)
 - if developer chooses to work on issue, they refresh page and assign issue to themself
 - developers works on the issue
 
-  **Happy Path:**
+  **Happy Path - Developer Finds a Fix:**
     - tries to reproduce the problem locally
     - hypothesizes about problem and applies a fix
     - confirms fix manually
@@ -15,6 +15,6 @@ This page describes the process flow for working on issues (AKA bug reports)
     - if completely confident in fix, closes issue before merge
     - if not confident, confirms fix after merge, then repeats this process if not fixed or closes the issue if fixed.  
 
-  **Less Happy path:**
+  **Less Happy Path - Developer does NOT Find a Fix:**
     - developer documents any findings/discoveries
     - developer unassigns the issue (and someone can then pick it up or they return to it repeating this process)
