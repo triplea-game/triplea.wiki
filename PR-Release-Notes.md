@@ -1,28 +1,38 @@
-Include a release note for notable changes that players would probably want to know about. Do not include a release note if there is no visible change to players.
+Include a release note for notable changes that players would probably want to know about.  Do not include a release note if there is no visible change to players or if the change is so overly technical players would not care.
+
+The target audience for release notes are players, they should be very human readable and easy to understand. To word a release note well, pretend a player in lobby asked you "what changed in this update from the last version?".
+
+
+Syntax:
+
+The release note comment is a tuple that is placed between special RELEASE_NOTE and END_RELEASE_NOTE comments. The first part of the release not comment is the update type, followed by a pipe and then the release note comment.
+
+```
+<!--RELEASE_NOTE-->[UPDATE TYPE]|[RELEASE NOTE COMMENT]<!--END_RELEASE_NOTE-->
+```
+
+UPDATE_TYPE should be one of:  { FIX, CHANGE, NEW }
+
 
 Example formats:
 
-FIX|Game can crash when attacking neutrals
-UPDATE|Player names in lobby are now alpha sorted
-FEATURE|Can right click player names to see info, including registration date.
-
-Note, the first token should be one of: { FIX, UPDATE, FEATURE }, following by a pipe, followed
-by the release note text. The release note is intended for a non-technical audience, it should make sense,
-be concise and give an overview of what changes that would be useful information  for the player.
-
-Think of a player asking you, "what has changed since the last version", and how you would answer that.
-Description text can be long, Do not add line breaks, just use line wrapping and keep typing. Example:
-
-< !--START_BLOCK -- > FEATURE|This is a very long feature request comment.  This is a very long feature request comment.  This is a very long feature request comment. This is a very long feature request comment. This is a very long feature request comment.< !-- END BLOCK -- >
--->
-<!--
-Add a comment for the release notes below between the RELEASE_NOTE comment blocks below
--->
-
 ```
-<!--RELEASE_NOTE--><!--END_RELEASE_NOTE-->
+<!--RELEASE_NOTE-->FIX|Game can crash when attacking neutrals<!--END_RELEASE_NOTE-->
+<!--RELEASE_NOTE-->CHANGE|Player names in lobby are now alpha sorted<!--END_RELEASE_NOTE-->
+<!--RELEASE_NOTE-->NEW|Can right click player names to see info, including registration date.<!--END_RELEASE_NOTE-->
 ```
 
+If a comment is very long, just keep typing and let the text word-wrap to a next line. Do not include line breaks.
+
+Example format for a very long note:
+
+```
+<!--RELEASE_NOTE-->FEATURE|This is a very long feature request comment.  This is a very long feature request comment.  This is a very long feature request comment. This is a very long feature request comment. This is a very long feature request comment.<!--END_RELEASE_NOTE-->
+
+
+## Release Note Script
+
+Run this script to parse release notes from merged PRs
 
 ```
 #!/bin/bash
