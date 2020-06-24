@@ -28,7 +28,7 @@ Example format for a very long note:
 
 ```
 <!--RELEASE_NOTE-->FEATURE|This is a very long feature request comment.  This is a very long feature request comment.  This is a very long feature request comment. This is a very long feature request comment. This is a very long feature request comment.<!--END_RELEASE_NOTE-->
-
+```
 
 ## Release Note Script
 
@@ -45,5 +45,4 @@ curl https://api.github.com/repos/triplea-game/triplea/pulls \
   | sed 's/RELEASE_NOTE-->//' \
   | sed 's/<!--END_RELEASE_NOTE$/|/' \
   | paste -d '' - -
-
 ```
