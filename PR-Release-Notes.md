@@ -37,7 +37,7 @@ Run this script to parse release notes from merged PRs
 ```
 #!/bin/bash
 
-curl https://api.github.com/repos/triplea-game/triplea/pulls \
+curl "https://api.github.com/repos/triplea-game/triplea/pulls?state=closed" \
   | grep -Eo "merged_at\":|number\":.*|RELEASE_NOTE.*END_RELEASE_NOTE" \
   | grep -B3 "merged_at\":" \
   | grep -B1 RELEASE_NOTE  \
