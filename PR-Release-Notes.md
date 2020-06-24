@@ -22,3 +22,18 @@ Add a comment for the release notes below between the RELEASE_NOTE comment block
 ```
 <!--RELEASE_NOTE--><!--END_RELEASE_NOTE-->
 ```
+
+
+```
+#!/bin/bash
+
+curl https://api.github.com/repos/triplea-game/triplea/pulls \
+  | grep -Eo "merged_at\":|number\":.*|RELEASE_NOTE.*END_RELEASE_NOTE" \
+  | grep -B3 "merged_at\":" \
+  | grep -B1 RELEASE_NOTE  \
+  | sed 's@^number": \([0-9]*\),$@|[#\1](https://github.com/triplea-game/triplea/pull/\1)|@' \
+  | sed 's/RELEASE_NOTE-->//' \
+  | sed 's/<!--END_RELEASE_NOTE$/|/' \
+  | paste -d '' - -
+
+```
