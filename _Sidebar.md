@@ -13,13 +13,6 @@
   * Maps:
     * [Broken Maps](Broken-Maps)
     * [Upgrade Maps Information](Upgrade-Maps-Information)
-  * Operations:
-    * [Server Ops](Server-Ops)
-    * [Server Setup](Server-Setup)
-    * Ansible:
-      * [Ansible Documentation](Ansible-Documentation)
-      * [Secrets Management](Secrets-Management)
-      * [Ansible Commands](Ansible-Commands)
   * Development:
     * [Areas of Need](Areas-of-Need)
     * Getting Started and Dev Setup Documentation:
