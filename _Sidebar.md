@@ -1,10 +1,4 @@
   * [Home](./Home)
-  * [Verifying Binaries](Verifying-Binaries)
-  * [QA Testing](QA-Testing)
-  * [Glossary](Glossary)
-  * [Game Rule Sets](Game-Rule-Sets)
-  * [PR Release Notes](PR-Release-Notes)
-  * [Issue WorkFlow And LifeCycle](Issue-WorkFlow-And-LifeCycle)
   * Map-Making:
     * [Updating Existing Maps](Updating-Existing-Maps)
     * [Creating Custom Map XML](Creating-Custom-Map-XML)
