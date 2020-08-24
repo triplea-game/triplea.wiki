@@ -1,12 +1,4 @@
   * [Home](./Home)
-  * Map-Making:
-    * [Updating Existing Maps](Updating-Existing-Maps)
-    * [Creating Custom Map XML](Creating-Custom-Map-XML)
-    * [Map and Map Skin Making](Map-and-Map-Skin-Making)
-    * [Uploading a Map To TripleA](Uploading-a-Map-To-TripleA)
-  * Maps:
-    * [Broken Maps](Broken-Maps)
-    * [Upgrade Maps Information](Upgrade-Maps-Information)
   * Development:
     * [Areas of Need](Areas-of-Need)
     * Getting Started and Dev Setup Documentation:
