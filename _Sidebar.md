@@ -1,13 +1,5 @@
   * [Home](./Home)
   * Development:
-    * [Areas of Need](Areas-of-Need)
-    * Getting Started and Dev Setup Documentation:
-      * [Local Build and Testing](Local-Build-and-Testing)
-      * [Making Database Changes](Making-Database-Changes)
-      * [DB Testing](DB-Testing)
-      * IDE-Setup:
-        * [Eclipse Setup](Eclipse-Setup)
-        * [IntelliJ Setup](IntelliJ-Setup)
     * [Error Handling and Logging](error-handling-and-logging)
     * Initiatives and Tech Debt:
       * [Development Initiatives](Development-Initiatives)
