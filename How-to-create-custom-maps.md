@@ -1,0 +1,1 @@
+This has been moved to: <https://github.com/triplea-game/triplea/tree/master/docs/map-making>
