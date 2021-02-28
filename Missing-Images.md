@@ -3,6 +3,8 @@
 | Carrier_hit (at least for Ottoman)
 
 
-
+## Pacific
+| https://github.com/triplea-game/triplea/issues/8875
+| Australian harbour
 
 
