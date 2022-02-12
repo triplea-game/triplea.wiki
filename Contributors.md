@@ -20,3 +20,4 @@
 ## Inactive forum moderators
 * [Cernel](https://forums.triplea-game.org/user/cernel) (area?) 
 * [ubernaut](https://forums.triplea-game.org/user/ubernaut) (area?) 
+* [wirkey](https://forums.triplea-game.org/user/wirkey) (area?) 
