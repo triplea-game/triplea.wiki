@@ -15,7 +15,7 @@
 * [vegryn](https://github.com/vegryn)
 * [sbridges](https://github.com/sbridges)
 * [ssoloff](https://github.com/ssoloff)
-* [ron-murhammer]https://github.com/ron-murhammer
+* [ron-murhammer](https://github.com/ron-murhammer)
 
 ## Inactive forum moderators
 * [Cernel](https://forums.triplea-game.org/user/cernel) (area?) 
