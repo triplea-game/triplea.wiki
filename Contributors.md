@@ -1,16 +1,22 @@
 # Contributors of TripleA
 ## Developers 
 ### With merge rights
-* @DanVanAtta 
-* @RoiEXLab 
+* [DanVanAtta](https://github.com/DanVanAtta)
+* [RoiEXLab](https://github.com/RoiEXLab)
 ### W/o merge rights
-* @RaiNova
-* @frigoref
-### Inactive
-* 
-
+* [RaiNova](https://github.com/RaiNova)
+* [frigoref](https://github.com/frigoref)
+* [beelee1](https://github.com/beelee1)
 ## Map makers
-* @XXX (map names) 
+* [RogerCooper](https://github.com/RogerCooper) (map names)
 
-## Forum moderators
-* @Cernel (area?) 
+## Inactive developers
+### With merge rights
+* [vegryn](https://github.com/vegryn)
+* [sbridges](https://github.com/sbridges)
+* [ssoloff](https://github.com/ssoloff)
+* [ron-murhammer]https://github.com/ron-murhammer
+
+## Inactive forum moderators
+* [Cernel](https://forums.triplea-game.org/user/cernel) (area?) 
+* [ubernaut](https://forums.triplea-game.org/user/ubernaut) (area?) 
