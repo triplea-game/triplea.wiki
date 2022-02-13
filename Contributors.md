@@ -10,14 +10,19 @@
 ## Map makers
 * [RogerCooper](https://github.com/RogerCooper) (map names)
 
+## Forum moderators
+* [Cernel](https://forums.triplea-game.org/user/cernel) (area?) 
+* [ubernaut](https://forums.triplea-game.org/user/ubernaut) (area?) 
+* [wirkey](https://forums.triplea-game.org/user/wirkey) (area?) 
+
 ## Inactive developers
 ### With merge rights
 * [vegryn](https://github.com/vegryn)
 * [sbridges](https://github.com/sbridges)
 * [ssoloff](https://github.com/ssoloff)
 * [ron-murhammer](https://github.com/ron-murhammer)
+### W/o merge rights
+*
 
 ## Inactive forum moderators
-* [Cernel](https://forums.triplea-game.org/user/cernel) (area?) 
-* [ubernaut](https://forums.triplea-game.org/user/ubernaut) (area?) 
-* [wirkey](https://forums.triplea-game.org/user/wirkey) (area?) 
+* 
