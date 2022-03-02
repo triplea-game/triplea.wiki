@@ -9,6 +9,7 @@
 * [beelee1](https://github.com/beelee1)
 ## Map makers
 * [RogerCooper](https://github.com/RogerCooper) (map names)
+## Rule gurus
 
 ## Forum moderators
 * [Cernel](https://forums.triplea-game.org/user/cernel) (area?) 
