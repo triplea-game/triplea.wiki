@@ -7,6 +7,8 @@
 * [RaiNova](https://github.com/RaiNova)
 * [frigoref](https://github.com/frigoref)
 * [beelee1](https://github.com/beelee1)
+## Issue Dispatcher
+* [beelee1](https://github.com/beelee1)
 ## Map makers
 * [RogerCooper](https://github.com/RogerCooper) (map names)
 ## Rule gurus
