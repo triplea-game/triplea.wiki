@@ -3,6 +3,7 @@
 ### With merge rights
 * [DanVanAtta](https://github.com/DanVanAtta)
 * [RoiEXLab](https://github.com/RoiEXLab)
+* [asvitkine](https://github.com/asvitkine)
 ### W/o merge rights
 * [RaiNova](https://github.com/RaiNova)
 * [frigoref](https://github.com/frigoref)
