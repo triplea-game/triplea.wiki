@@ -2,5 +2,3 @@ Welcome to the triplea wiki, home for TripleA project documentation. See the sid
 
 
 - [UpTimeRobot Dashboard](https://stats.uptimerobot.com/14RYqsN5m)
-- [CodeCov](https://codecov.io/gh/triplea-game)
-- [LGTM](https://lgtm.com/projects/g/triplea-game/triplea/)
