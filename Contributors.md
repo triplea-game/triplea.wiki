@@ -4,9 +4,8 @@
 * [DanVanAtta](https://github.com/DanVanAtta)
 * [RoiEXLab](https://github.com/RoiEXLab)
 * [asvitkine](https://github.com/asvitkine)
-### W/o merge rights
-* [RaiNova](https://github.com/RaiNova)
 * [frigoref](https://github.com/frigoref)
+### W/o merge rights
 * [beelee1](https://github.com/beelee1)
 ## Issue dispatcher
 * [beelee1](https://github.com/beelee1)
@@ -26,6 +25,7 @@
 * [ssoloff](https://github.com/ssoloff)
 * [ron-murhammer](https://github.com/ron-murhammer)
 ### W/o merge rights
+* [RaiNova](https://github.com/RaiNova)
 *
 
 ## Inactive forum moderators
